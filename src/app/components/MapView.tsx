@@ -1,8 +1,11 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Layers, ChevronUp } from "lucide-react";
+import { createPortal } from "react-dom";
+import { Layers, ChevronUp, Info } from "lucide-react";
 import type { Village } from "../data/village-types";
+import { isVillageScored, SCORES_PENDING_LABEL } from "../data/village-score";
+import { ScoringGuidelinesModal } from "./ScoringGuidelinesModal";
 
 interface MapViewProps {
   villages: Village[];
@@ -10,8 +13,12 @@ interface MapViewProps {
   onVillageClick: (village: Village) => void;
 }
 
-const getMarkerColor = (score: number, isSelected: boolean) => {
+const PENDING_COLOR = "#9ca3af";
+
+const getMarkerColor = (village: Village, isSelected: boolean) => {
   if (isSelected) return "#f59e0b";
+  if (!isVillageScored(village)) return PENDING_COLOR;
+  const score = village.overallScore;
   if (score <= 2.0) return "#ef4444";
   if (score <= 3.5) return "#eab308";
   return "#10b981";
@@ -48,6 +55,7 @@ export function MapView({ villages, selectedVillageId, onVillageClick }: MapView
   const layerRef = useRef<any>(null);
   const geoJsonLayersRef = useRef<Record<string, any>>({});
   const [isLegendExpanded, setIsLegendExpanded] = useState(false);
+  const [isGuidelinesOpen, setIsGuidelinesOpen] = useState(false);
   const [isTileLegendExpanded, setIsTileLegendExpanded] = useState(false);
   const [visibleGeoJsonLayers, setVisibleGeoJsonLayers] = useState<Record<string, boolean>>({
     "ganga-tributaries": true,
@@ -155,7 +163,7 @@ export function MapView({ villages, selectedVillageId, onVillageClick }: MapView
 
     villages.forEach((village) => {
       const isSelected = village.id === selectedVillageId;
-      const color = getMarkerColor(village.overallScore, isSelected);
+      const color = getMarkerColor(village, isSelected);
       const size = isSelected ? 18 : 12;
       const border = isSelected ? 4 : 2;
 
@@ -180,7 +188,7 @@ export function MapView({ villages, selectedVillageId, onVillageClick }: MapView
             <strong style="font-size: 14px; color: #1f2937;">${village.name}</strong><br/>
             <span style="color:#6b7280; font-size: 12px;">${village.district}, ${village.state}</span><br/>
             <div style="margin-top: 4px; padding-top: 4px; border-top: 1px solid #e5e7eb;">
-              <span style="font-size: 12px; font-weight: 500; color: #4b5563;">Score: ${formatScore(village.overallScore)}/5</span>
+              <span style="font-size: 12px; font-weight: 500; color: #4b5563;">${isVillageScored(village) ? `Score: ${formatScore(village.overallScore)}/5` : SCORES_PENDING_LABEL}</span>
             </div>
           </div>`,
           { offset: [0, -10], closeButton: false }
@@ -313,7 +321,7 @@ export function MapView({ villages, selectedVillageId, onVillageClick }: MapView
     markersRef.current.forEach((marker, index) => {
       const village = villages[index];
       const isSelected = village.id === selectedVillageId;
-      const color = getMarkerColor(village.overallScore, isSelected);
+      const color = getMarkerColor(village, isSelected);
       const size = isSelected ? 18 : 12;
       const border = isSelected ? 4 : 2;
 
@@ -508,22 +516,37 @@ export function MapView({ villages, selectedVillageId, onVillageClick }: MapView
         {/* Collapsible Content */}
         <div className={`${isLegendExpanded ? 'block' : 'hidden'} md:block p-3 md:p-3 border-t border-gray-100 md:border-0`}>
           <div className="mb-3 pb-3 border-b border-gray-200">
-            <p className="mb-2 text-[13px] font-semibold text-gray-600">Score Legend</p>
-            <div className="flex flex-col gap-1.5">
-              {[
-                { color: "#ef4444", label: "Needs Attention (0-2)" },
-                { color: "#eab308", label: "Improvement Needed (2.01-3.5)" },
-                { color: "#10b981", label: "Well Performing (3.51-5)" },
-              ].map((item) => (
-                <div key={item.label} className="flex items-center gap-2">
-                  <div
-                    className="w-3 h-3 rounded-full border border-white shadow-sm flex-shrink-0"
-                    style={{ background: item.color }}
-                  />
-                  <span className="text-[12px] text-gray-700">{item.label}</span>
-                </div>
-              ))}
-            </div>
+            <button
+              type="button"
+              onClick={() => setIsGuidelinesOpen(true)}
+              aria-haspopup="dialog"
+              title="View the indicator scoring guidelines"
+              className="group block w-[calc(100%+0.75rem)] -mx-1.5 px-1.5 py-1 rounded-md text-left cursor-pointer hover:bg-blue-50 transition-colors"
+            >
+              <span className="mb-2 flex items-center justify-between gap-3">
+                <span className="text-[13px] font-semibold text-gray-600">Score Legend</span>
+                <span className="flex items-center gap-1 text-[11px] font-medium text-blue-600 group-hover:underline">
+                  <Info className="w-3.5 h-3.5" />
+                  Scoring guide
+                </span>
+              </span>
+              <span className="flex flex-col gap-1.5">
+                {[
+                  { color: "#ef4444", label: "Needs Attention (0-2)" },
+                  { color: "#eab308", label: "Improvement Needed (2.01-3.5)" },
+                  { color: "#10b981", label: "Well Performing (3.51-5)" },
+                  ...(villages.every(isVillageScored) ? [] : [{ color: PENDING_COLOR, label: SCORES_PENDING_LABEL }]),
+                ].map((item) => (
+                  <span key={item.label} className="flex items-center gap-2">
+                    <span
+                      className="w-3 h-3 rounded-full border border-white shadow-sm flex-shrink-0"
+                      style={{ background: item.color }}
+                    />
+                    <span className="text-[12px] text-gray-700">{item.label}</span>
+                  </span>
+                ))}
+              </span>
+            </button>
           </div>
 
           <div>
@@ -554,6 +577,10 @@ export function MapView({ villages, selectedVillageId, onVillageClick }: MapView
           </div>
         </div>
       </div>
+
+      {/* Portal to <body>: the legend's backdrop-blur and Leaflet's stacking would otherwise trap the overlay */}
+      {isGuidelinesOpen &&
+        createPortal(<ScoringGuidelinesModal onClose={() => setIsGuidelinesOpen(false)} />, document.body)}
     </div>
   );
 }

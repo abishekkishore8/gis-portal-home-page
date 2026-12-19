@@ -1,11 +1,12 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { MapView } from "../components/MapView";
 import { VillageList } from "../components/VillageList";
 import { VillageDetail } from "../components/VillageDetail";
 import { ImageGallery } from "../components/ImageGallery";
+import { BiodiversityCardViewer } from "../components/BiodiversityCardViewer";
 import type { SiteContent } from "../data/site-content";
 import type { Village } from "../data/village-types";
 import { Globe, Map, List, X, Menu } from "lucide-react";
@@ -24,6 +25,7 @@ export function VillagesPage({ initialVillages, siteContent }: VillagesPageProps
   );
   const [detailVillage, setDetailVillage] = useState<Village | null>(null);
   const [galleryVillage, setGalleryVillage] = useState<Village | null>(null);
+  const [bioCardVillage, setBioCardVillage] = useState<Village | null>(null);
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
 
   useEffect(() => {
@@ -34,6 +36,7 @@ export function VillagesPage({ initialVillages, siteContent }: VillagesPageProps
   const handleSelectVillage = (village: Village) => {
     setSelectedVillageId(village.id);
     setGalleryVillage(null);
+    setBioCardVillage(null);
     router.push(`/villages?selected=${village.id}`);
     setIsSidebarOpen(false);
   };
@@ -41,6 +44,7 @@ export function VillagesPage({ initialVillages, siteContent }: VillagesPageProps
   const handleViewDetails = (village: Village) => {
     setDetailVillage(village);
     setGalleryVillage(null);
+    setBioCardVillage(null);
     setIsSidebarOpen(true);
   };
 
@@ -50,12 +54,23 @@ export function VillagesPage({ initialVillages, siteContent }: VillagesPageProps
   };
 
   const handleShowImages = (village: Village) => {
+    setBioCardVillage(null);
     setGalleryVillage(village);
   };
 
   const handleCloseGallery = () => {
     setGalleryVillage(null);
   };
+
+  const handleShowBiodiversityCard = (village: Village) => {
+    setGalleryVillage(null);
+    setBioCardVillage(village);
+    setIsSidebarOpen(false); // on mobile/tablet the list overlays the panel, so get it out of the way
+  };
+
+  const handleCloseBiodiversityCard = useCallback(() => {
+    setBioCardVillage(null);
+  }, []);
 
   return (
     <div className="flex flex-col h-screen bg-gray-100">
@@ -130,24 +145,34 @@ export function VillagesPage({ initialVillages, siteContent }: VillagesPageProps
               onSelectVillage={handleSelectVillage}
               onViewDetails={handleViewDetails}
               onShowImages={handleShowImages}
+              onShowBiodiversityCard={handleShowBiodiversityCard}
             />
           )}
         </div>
 
         {/* Right Panel - Map or Image Gallery */}
         <div className="flex-1 w-full h-full relative flex flex-col bg-gray-100 z-10">
-          {/* Toggle Button for mobile/tablet */}
-          <button
-            onClick={() => setIsSidebarOpen(!isSidebarOpen)}
-            className="absolute top-4 left-14 sm:left-16 z-[1000] lg:hidden bg-white/95 backdrop-blur-sm w-36 md:w-40 rounded-lg shadow-lg text-gray-700 hover:bg-gray-50 flex items-center justify-between px-3 py-2 border border-gray-200"
-          >
-            <div className="flex items-center gap-1.5">
-              <Menu className="w-3.5 h-3.5 text-gray-600" />
-              <span className="text-[11px] font-semibold text-gray-700">Village List</span>
-            </div>
-          </button>
+          {/* Toggle Button for mobile/tablet (hidden over the card/photo panels, where it would
+              cover their header; the top nav list button still opens the sidebar) */}
+          {!bioCardVillage && !galleryVillage && (
+            <button
+              onClick={() => setIsSidebarOpen(!isSidebarOpen)}
+              className="absolute top-4 left-14 sm:left-16 z-[1000] lg:hidden bg-white/95 backdrop-blur-sm w-36 md:w-40 rounded-lg shadow-lg text-gray-700 hover:bg-gray-50 flex items-center justify-between px-3 py-2 border border-gray-200"
+            >
+              <div className="flex items-center gap-1.5">
+                <Menu className="w-3.5 h-3.5 text-gray-600" />
+                <span className="text-[11px] font-semibold text-gray-700">Village List</span>
+              </div>
+            </button>
+          )}
 
-          {galleryVillage ? (
+          {bioCardVillage ? (
+            <BiodiversityCardViewer
+              key={bioCardVillage.id}
+              village={bioCardVillage}
+              onClose={handleCloseBiodiversityCard}
+            />
+          ) : galleryVillage ? (
             <ImageGallery village={galleryVillage} onClose={handleCloseGallery} />
           ) : (
             <MapView

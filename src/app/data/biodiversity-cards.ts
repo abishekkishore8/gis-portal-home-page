@@ -1,0 +1,47 @@
+// Village IDs that have a biodiversity card image at /public/biodiversity-cards/<id>.webp.
+// Source artwork lives in the "Biodiversity Card" folder (watermark cropped, converted to WebP).
+const VILLAGES_WITH_BIODIVERSITY_CARD = new Set([
+  "ashnahi-patti",
+  "bagi",
+  "beelpur",
+  "beerbal",
+  "betalbasan",
+  "chittupur",
+  "daranagar",
+  "deer-forest",
+  "dhaka",
+  "dinkarpur",
+  "domri",
+  "dumarhar-khurd",
+  "ghat-jamni",
+  "kaccheri",
+  "khawaspur",
+  "madanpur",
+  "maskaliya",
+  "mokimpur",
+  "molnapur",
+  "nawli",
+  "nawwa-awwal",
+  "nayachar",
+  "niwadi-khadar",
+  "pathanpurwa",
+  "raghunathpur",
+  "rajepur",
+  "rajghat",
+  "rampur",
+  "rampur-ghat",
+  "rasalpur",
+  "saidpur",
+  "shahjadpur",
+  "siror",
+  "siswa",
+  "sonbarsa",
+  "tajewala",
+  "tatepur",
+  "teentanga",
+  "udaygarhi",
+]);
+
+export function getBiodiversityCardSrc(villageId: string): string | null {
+  return VILLAGES_WITH_BIODIVERSITY_CARD.has(villageId) ? `/biodiversity-cards/${villageId}.webp` : null;
+}

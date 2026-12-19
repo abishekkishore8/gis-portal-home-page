@@ -3,7 +3,9 @@
 import { useState, useMemo } from "react";
 import type { Village } from "../data/village-types";
 import { formatIndianWholeNumber } from "../data/number-format";
-import { MapPin, Search, Users, Home, ChevronRight, Eye, Image } from "lucide-react";
+import { getBiodiversityCardSrc } from "../data/biodiversity-cards";
+import { isVillageScored, SCORES_PENDING_LABEL } from "../data/village-score";
+import { MapPin, Search, Users, Home, ChevronRight, Eye, Image, Leaf } from "lucide-react";
 
 interface VillageListProps {
   villages: Village[];
@@ -11,6 +13,7 @@ interface VillageListProps {
   onSelectVillage: (village: Village) => void;
   onViewDetails: (village: Village) => void;
   onShowImages?: (village: Village) => void;
+  onShowBiodiversityCard?: (village: Village) => void;
 }
 
 const getScoreColor = (score: number) => {
@@ -31,7 +34,14 @@ const formatScore = (score: number) =>
     maximumFractionDigits: 2,
   }).format(score);
 
-export function VillageList({ villages, selectedVillageId, onSelectVillage, onViewDetails, onShowImages }: VillageListProps) {
+export function VillageList({
+  villages,
+  selectedVillageId,
+  onSelectVillage,
+  onViewDetails,
+  onShowImages,
+  onShowBiodiversityCard,
+}: VillageListProps) {
   const [searchQuery, setSearchQuery] = useState("");
   const [filterState, setFilterState] = useState("all");
 
@@ -134,11 +144,15 @@ export function VillageList({ villages, selectedVillageId, onSelectVillage, onVi
                     </p>
                   </div>
                   <span
-                    className={`px-2 py-0.5 rounded-full text-[11px] border self-start sm:self-auto ${getScoreColor(
-                      village.overallScore
-                    )}`}
+                    className={`px-2 py-0.5 rounded-full text-[11px] border self-start sm:self-auto ${
+                      isVillageScored(village)
+                        ? getScoreColor(village.overallScore)
+                        : "bg-gray-100 text-gray-600 border-gray-200"
+                    }`}
                   >
-                    {getScoreLabel(village.overallScore)} ({formatScore(village.overallScore)}/5)
+                    {isVillageScored(village)
+                      ? `${getScoreLabel(village.overallScore)} (${formatScore(village.overallScore)}/5)`
+                      : SCORES_PENDING_LABEL}
                   </span>
                 </div>
 
@@ -182,6 +196,18 @@ export function VillageList({ villages, selectedVillageId, onSelectVillage, onVi
                     </button>
                   )}
                 </div>
+                {onShowBiodiversityCard && getBiodiversityCardSrc(village.id) && (
+                  <button
+                    className="mt-2 w-full flex items-center justify-center gap-1.5 py-2 sm:py-1.5 rounded-lg text-[13px] bg-emerald-50 text-emerald-700 hover:bg-emerald-100 transition-colors border border-emerald-200"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      onShowBiodiversityCard(village);
+                    }}
+                  >
+                    <Leaf className="w-3.5 h-3.5" />
+                    Biodiversity Card
+                  </button>
+                )}
               </div>
             </div>
           );

@@ -18,6 +18,7 @@ import { formatIndianWholeNumber } from "../data/number-format";
 import type { SiteContent } from "../data/site-content";
 import type { Village } from "../data/village-types";
 import { getCategoryIcon } from "../data/site-content-helpers";
+import { isVillageScored } from "../data/village-score";
 
 type HomePageProps = {
   initialVillages: Village[];
@@ -32,8 +33,9 @@ export function HomePage({ initialVillages, siteContent }: HomePageProps) {
   const totalPop = villages.reduce((sum, village) => sum + village.population, 0);
   const totalHH = villages.reduce((sum, village) => sum + village.households, 0);
   const statesSet = new Set(villages.map((village) => village.state));
+  const scoredVillages = villages.filter(isVillageScored);
   const avgScore = (
-    villages.reduce((sum, village) => sum + village.overallScore, 0) / Math.max(villages.length, 1)
+    scoredVillages.reduce((sum, village) => sum + village.overallScore, 0) / Math.max(scoredVillages.length, 1)
   ).toFixed(2);
 
   const handleVillageClick = (village: Village) => {
@@ -263,7 +265,7 @@ export function HomePage({ initialVillages, siteContent }: HomePageProps) {
         <div className="max-w-screen-2xl mx-auto px-6 py-8">
           <h3 className="text-gray-800 text-[18px] mb-4">{siteContent.topVillagesTitle}</h3>
           <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-3">
-            {[...villages]
+            {[...scoredVillages]
               .sort((a, b) => b.overallScore - a.overallScore)
               .slice(0, 5)
               .map((village) => (

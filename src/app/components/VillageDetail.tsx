@@ -5,6 +5,7 @@ import { createPortal } from "react-dom";
 import { formatIndianWholeNumber } from "../data/number-format";
 import type { Village, CategoryScore } from "../data/village-types";
 import type { SiteContent } from "../data/site-content";
+import { isCategoryScored, isVillageScored, SCORES_PENDING_LABEL } from "../data/village-score";
 import { getSolutionsForCategory, getSolutionLevel, getCategoryIcon } from "../data/site-content-helpers";
 import {
   ArrowLeft,
@@ -95,10 +96,16 @@ function SolutionsModal({
             <div className="flex items-center gap-2 mt-1.5">
               <span className="text-[13px] text-gray-500">Theme: {category.category}</span>
               <span className="text-gray-300">|</span>
-              <span className="text-[13px] text-gray-500">Village Score: {formatScore(scoreOnScale10)}/5</span>
-              <span className={`px-2.5 py-0.5 rounded-full text-[11px] font-semibold ${levelColor}`}>
-                Level: {levelLabel}
-              </span>
+              {isCategoryScored(category) ? (
+                <>
+                  <span className="text-[13px] text-gray-500">Village Score: {formatScore(scoreOnScale10)}/5</span>
+                  <span className={`px-2.5 py-0.5 rounded-full text-[11px] font-semibold ${levelColor}`}>
+                    Level: {levelLabel}
+                  </span>
+                </>
+              ) : (
+                <span className="text-[13px] text-gray-500">{SCORES_PENDING_LABEL}</span>
+              )}
             </div>
           </div>
           <button
@@ -205,7 +212,9 @@ export function VillageDetail({ village, siteContent, onBack, onShowImages }: Vi
           <div className="inline-flex items-center gap-2 rounded-full bg-white/16 px-3 py-2 text-sm text-blue-50">
             <TrendingUp className="w-4 h-4 shrink-0" />
             <span className="text-blue-100">Overall:</span>
-            <span className="text-white">{formatScore(village.overallScore)}/5</span>
+            <span className="text-white">
+              {isVillageScored(village) ? `${formatScore(village.overallScore)}/5` : SCORES_PENDING_LABEL}
+            </span>
           </div>
 
           {onShowImages && (
@@ -230,6 +239,7 @@ export function VillageDetail({ village, siteContent, onBack, onShowImages }: Vi
         <div className="space-y-1">
           {village.scores.map((catScore) => {
             const isExpanded = expandedCategory === catScore.category;
+            const isScored = isCategoryScored(catScore);
             return (
               <div
                 key={catScore.category}
@@ -251,17 +261,21 @@ export function VillageDetail({ village, siteContent, onBack, onShowImages }: Vi
                           catScore.output
                         )}`}
                       >
-                        {catScore.output}
+                        {isScored ? catScore.output : SCORES_PENDING_LABEL}
                       </span>
-                      <span className="text-[12px] text-gray-500 whitespace-nowrap">
-                        Score: {formatScore(catScore.scoreOnScale10)}/5
-                      </span>
-                      <div className="w-16 h-1.5 bg-gray-200 rounded-full overflow-hidden shrink-0">
-                        <div
-                          className={`h-full rounded-full ${getScoreBg(catScore.scoreOnScale10, 5)}`}
-                          style={{ width: `${(catScore.scoreOnScale10 / 5) * 100}%` }}
-                        />
-                      </div>
+                      {isScored && (
+                        <>
+                          <span className="text-[12px] text-gray-500 whitespace-nowrap">
+                            Score: {formatScore(catScore.scoreOnScale10)}/5
+                          </span>
+                          <div className="w-16 h-1.5 bg-gray-200 rounded-full overflow-hidden shrink-0">
+                            <div
+                              className={`h-full rounded-full ${getScoreBg(catScore.scoreOnScale10, 5)}`}
+                              style={{ width: `${(catScore.scoreOnScale10 / 5) * 100}%` }}
+                            />
+                          </div>
+                        </>
+                      )}
                     </div>
                   </div>
                   <button
@@ -286,6 +300,11 @@ export function VillageDetail({ village, siteContent, onBack, onShowImages }: Vi
                 {/* Expanded Details */}
                 {isExpanded && (
                   <div className="border-t border-gray-100">
+                    {!isScored && (
+                      <p className="px-4 py-3 text-[12px] text-gray-500">
+                        Indicator scores for this village have not been added yet.
+                      </p>
+                    )}
                     {catScore.subCategories.map((sub, idx) => (
                       <div
                         key={idx}
