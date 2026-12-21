@@ -254,10 +254,14 @@ export function MapView({ villages, selectedVillageId, onVillageClick }: MapView
       }
     ];
 
+    // Cancel pending downloads when the map closes (e.g. the photo panel opens)
+    const controller = new AbortController();
+
     geoJsonLayers.forEach(({ key, url, color, weight }) => {
-      fetch(url)
+      fetch(url, { signal: controller.signal })
         .then(res => res.json())
         .then(geojson => {
+          if (controller.signal.aborted || !mapRef.current) return;
           console.log(`Loaded ${key}:`, geojson.features?.length || 0, 'features');
           const geoJsonLayer = L.geoJSON(geojson, {
             pane: `${key}-pane`,
@@ -287,8 +291,12 @@ export function MapView({ villages, selectedVillageId, onVillageClick }: MapView
             console.log(`Added ${key} to map`);
           }
         })
-        .catch(err => console.error(`Failed to load ${key}:`, err));
+        .catch(err => {
+          if (!controller.signal.aborted) console.error(`Failed to load ${key}:`, err);
+        });
     });
+
+    return () => controller.abort();
   }, [leafletLoaded]);
 
   // Handle GeoJSON layer visibility changes
