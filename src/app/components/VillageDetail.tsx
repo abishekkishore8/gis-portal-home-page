@@ -240,6 +240,8 @@ export function VillageDetail({ village, siteContent, onBack, onShowImages }: Vi
           {village.scores.map((catScore) => {
             const isExpanded = expandedCategory === catScore.category;
             const isScored = isCategoryScored(catScore);
+            // Same bands as the map legend and the Solutions window (0-2 / 2.01-3.5 / 3.51-5)
+            const levelName = { low: "Low", medium: "Medium", high: "High" }[getSolutionLevel(catScore.scoreOnScale10)];
             return (
               <div
                 key={catScore.category}
@@ -258,10 +260,10 @@ export function VillageDetail({ village, siteContent, onBack, onShowImages }: Vi
                     <div className="flex flex-wrap items-center gap-x-3 gap-y-1 mt-1">
                       <span
                         className={`px-2 py-0.5 rounded-full text-[11px] border ${getOutputBadge(
-                          catScore.output
+                          isScored ? levelName : ""
                         )}`}
                       >
-                        {isScored ? catScore.output : SCORES_PENDING_LABEL}
+                        {isScored ? levelName : SCORES_PENDING_LABEL}
                       </span>
                       {isScored && (
                         <>
