@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Digital Village Microplan Portal">
+  <defs><clipPath id="c"><circle cx="32" cy="25.5" r="18.5"/></clipPath></defs>
+  <path d="M32 63C27 55 8 42 8 25.5a24 24 0 0 1 48 0C56 42 37 55 32 63Z" fill="#fff"/>
+  <g clip-path="url(#c)">
+    <path d="M13 6h38v40H13z" fill="#bfdbfe"/>
+    <path d="M12 31q10-6 20-3t21-3v20H12z" fill="#22a65a"/>
+    <path d="M24.500 20h15v13h-15z" fill="#fde7c3"/>
+    <path d="M30 25.500h4V33h-4z" fill="#92400e"/>
+    <path d="M32 10.500 43 21.500H21z" fill="#ea7317"/>
+    <path d="M12 34.500q5-3.500 10 0t10 0 10 0 10 0V46H12z" fill="#0ea5e9"/>
+    <path d="M12 39.500q5-3 10 0t10 0 10 0 10 0" fill="none" stroke="#fff" stroke-width="1.800"/>
+  </g>
+</svg>

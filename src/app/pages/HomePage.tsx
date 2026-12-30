@@ -48,8 +48,8 @@ export function HomePage({ initialVillages, siteContent }: HomePageProps) {
         <div className="max-w-screen-2xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 px-6 py-3">
           <div className="w-full md:w-auto flex items-center justify-between">
             <div className="flex items-center gap-3">
-              <div className="w-9 h-9 rounded-lg bg-white flex items-center justify-center border border-gray-200 shadow-sm">
-                <img src="/logo.svg" alt="" className="w-7 h-7" />
+              <div className="w-10 h-10 flex items-center justify-center shrink-0">
+                <img src="/logo.svg" alt="" className="w-10 h-10" />
               </div>
               <div>
                 <h1 className="text-[16px] md:text-[18px] text-gray-800 leading-tight">Digital Village Microplan Portal</h1>
