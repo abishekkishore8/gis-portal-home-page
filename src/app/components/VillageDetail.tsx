@@ -6,7 +6,7 @@ import { formatIndianWholeNumber } from "../data/number-format";
 import type { Village, CategoryScore } from "../data/village-types";
 import type { SiteContent } from "../data/site-content";
 import { isCategoryScored, isVillageScored, SCORES_PENDING_LABEL } from "../data/village-score";
-import { getSolutionsForCategory, getSolutionLevel, getCategoryIcon } from "../data/site-content-helpers";
+import { getSolutionsForCategory, getSolutionLevel, getCategoryIcon, getCategoryLabel, getIndicatorLabel } from "../data/site-content-helpers";
 import {
   ArrowLeft,
   MapPin,
@@ -94,7 +94,7 @@ function SolutionsModal({
               Proposed Activities and Suggested Implementing Agencies
             </h3>
             <div className="flex items-center gap-2 mt-1.5">
-              <span className="text-[13px] text-gray-500">Theme: {category.category}</span>
+              <span className="text-[13px] text-gray-500">Theme: {getCategoryLabel(category.category)}</span>
               <span className="text-gray-300">|</span>
               {isCategoryScored(category) ? (
                 <>
@@ -249,14 +249,14 @@ export function VillageDetail({ village, siteContent, onBack, onShowImages }: Vi
               >
                 {/* Category Header */}
                 <div
-                  className="flex items-center gap-3 p-3 cursor-pointer hover:bg-gray-50 transition-colors"
+                  className="flex flex-wrap lg:flex-nowrap items-center gap-3 p-3 cursor-pointer hover:bg-gray-50 transition-colors"
                   onClick={() =>
                     setExpandedCategory(isExpanded ? null : catScore.category)
                   }
                 >
                   <span className="text-xl shrink-0">{getCategoryIcon(catScore.category)}</span>
                   <div className="flex-1 min-w-0">
-                    <h4 className="text-[14px] text-gray-800 leading-snug">{catScore.category}</h4>
+                    <h4 className="text-[14px] text-gray-800 leading-snug">{getCategoryLabel(catScore.category)}</h4>
                     <div className="flex flex-wrap items-center gap-x-3 gap-y-1 mt-1">
                       <span
                         className={`px-2 py-0.5 rounded-full text-[11px] border ${getOutputBadge(
@@ -281,14 +281,14 @@ export function VillageDetail({ village, siteContent, onBack, onShowImages }: Vi
                     </div>
                   </div>
                   <button
-                    className="px-3 py-1.5 text-[12px] bg-amber-50 text-amber-700 border border-amber-200 rounded-lg hover:bg-amber-100 transition-colors flex items-center gap-1 shrink-0"
+                    className="px-3 py-1.5 text-[12px] bg-amber-50 text-amber-700 border border-amber-200 rounded-lg hover:bg-amber-100 transition-colors flex items-center justify-center gap-1 shrink-0 order-last w-full lg:order-none lg:w-auto"
                     onClick={(e) => {
                       e.stopPropagation();
                       setSolutionsCategory(catScore);
                     }}
                   >
                     <Lightbulb className="w-3.5 h-3.5" />
-                    Solutions
+                    Suggested Activities
                   </button>
                   <div className="shrink-0 text-gray-400">
                     {isExpanded ? (
@@ -314,7 +314,7 @@ export function VillageDetail({ village, siteContent, onBack, onShowImages }: Vi
                       >
                         <div className="px-4 py-3 bg-gray-50/50">
                           <div className="flex items-center justify-between mb-2">
-                            <p className="text-[13px] text-gray-700">{sub.subCategory}</p>
+                            <p className="text-[13px] text-gray-700">{getIndicatorLabel(sub.subCategory)}</p>
                             <span className="text-[12px] text-gray-500 bg-gray-100 px-2 py-0.5 rounded">
                               Weight: {sub.score}
                             </span>
@@ -343,7 +343,7 @@ export function VillageDetail({ village, siteContent, onBack, onShowImages }: Vi
                                 key={iIdx}
                                 className="grid grid-cols-3 gap-0 px-3 py-2 text-[12px] border-t border-gray-100"
                               >
-                                <div className="text-gray-700">{ind.name}</div>
+                                <div className="text-gray-700">{getIndicatorLabel(ind.name)}</div>
                                 <div className="text-center text-gray-500">
                                   {ind.maxIndividualScore}
                                 </div>

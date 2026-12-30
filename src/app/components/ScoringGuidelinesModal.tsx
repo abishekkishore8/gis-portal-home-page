@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { X, BookOpen, ArrowUp, ArrowDown, Scale, AlertTriangle, Info } from "lucide-react";
-import { getCategoryIcon } from "../data/site-content-helpers";
+import { getCategoryIcon, getCategoryLabel, getIndicatorLabel } from "../data/site-content-helpers";
 import {
   GUIDELINES_TITLE,
   GUIDELINES_SUBTITLE,
@@ -89,8 +89,8 @@ function ThemeHeading({ name, portalCategory }: { name: string; portalCategory: 
       </span>
       <div className="min-w-0">
         <p className="text-[14px] font-semibold text-gray-800">{name}</p>
-        {portalCategory !== name && (
-          <p className="text-[11px] text-gray-500">Shown in portal as “{portalCategory}”</p>
+        {getCategoryLabel(portalCategory) !== name.replace(/^\d+\. /, "") && (
+          <p className="text-[11px] text-gray-500">Shown in portal as “{getCategoryLabel(portalCategory)}”</p>
         )}
       </div>
     </div>
@@ -201,7 +201,7 @@ function IndicatorsTab() {
               >
                 <span className="flex-1 text-[12.5px] text-gray-700">
                   <span className="text-gray-400 mr-1.5">{i + 1}.</span>
-                  {ind.name}
+                  {getIndicatorLabel(ind.name)}
                   {ind.note && <span className="text-gray-400">*</span>}
                   {ind.note && <span className="mt-1 block text-[11.5px] text-gray-500 italic">* {ind.note}</span>}
                 </span>

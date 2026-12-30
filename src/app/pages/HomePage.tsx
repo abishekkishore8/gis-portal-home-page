@@ -17,7 +17,7 @@ import { MapView } from "../components/MapView";
 import { formatIndianWholeNumber } from "../data/number-format";
 import type { SiteContent } from "../data/site-content";
 import type { Village } from "../data/village-types";
-import { getCategoryIcon } from "../data/site-content-helpers";
+import { getCategoryIcon, getCategoryLabel } from "../data/site-content-helpers";
 import { isVillageScored } from "../data/village-score";
 
 type HomePageProps = {
@@ -206,7 +206,7 @@ export function HomePage({ initialVillages, siteContent }: HomePageProps) {
                 <div className={`w-9 h-9 rounded-lg flex items-center justify-center text-lg ${area.color}`}>
                   {getCategoryIcon(area.label)}
                 </div>
-                <span className="text-[13px] text-gray-700 font-medium">{area.label}</span>
+                <span className="text-[13px] text-gray-700 font-medium">{getCategoryLabel(area.label)}</span>
               </div>
             ))}
           </div>

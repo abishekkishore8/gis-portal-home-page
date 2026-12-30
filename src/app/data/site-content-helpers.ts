@@ -12,6 +12,20 @@ export const categoryIcons: Record<string, string> = {
   "Biodiversity Conservation Plan": "🦋",
 };
 
+// Names shown to visitors where they differ from the category key stored in the database
+const categoryLabels: Record<string, string> = {
+  "Fishery": "Fisheries",
+  "Biodiversity Conservation Plan": "Biodiversity and Habitat Management",
+};
+
+export function getCategoryLabel(category: string): string {
+  return categoryLabels[category] || category;
+}
+
+export function getIndicatorLabel(indicator: string): string {
+  return indicator.replace(/^Protection status of critical habitats/i, "Status of critical habitats");
+}
+
 export function getCategoryIcon(category: string): string {
   return categoryIcons[category] || "📋";
 }
