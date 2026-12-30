@@ -219,25 +219,6 @@ export function HomePage({ initialVillages, siteContent }: HomePageProps) {
         </div>
       </section>
 
-      <section className="bg-white border-y border-gray-200">
-        <div className="max-w-screen-2xl mx-auto px-6 py-8">
-          <h3 className="text-gray-800 text-[18px] mb-4">{siteContent.galleryTitle}</h3>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
-            {siteContent.photoGallery.map((photo, index) => (
-              <div key={`${photo.src}-${index}`} className="relative group rounded-xl overflow-hidden aspect-[4/3]">
-                <ImageWithFallback
-                  src={photo.src}
-                  alt={photo.alt ?? photo.caption ?? "Gallery image"}
-                  className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
-                <p className="absolute bottom-2.5 left-3 right-3 text-[12px] text-white">{photo.caption}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       <section id="map-section" className="max-w-screen-2xl mx-auto px-6 py-8 w-full">
         <div className="flex items-center justify-between mb-4">
           <div>
