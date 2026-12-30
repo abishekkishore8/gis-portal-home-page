@@ -210,12 +210,6 @@ export function HomePage({ initialVillages, siteContent }: HomePageProps) {
               </div>
             ))}
           </div>
-          <div className="mt-4 p-4 rounded-xl bg-gradient-to-r from-blue-50 to-indigo-50 border border-blue-100">
-            <p className="text-[13px] text-blue-700">
-              <strong>9 Assessment Categories</strong> with expandable sub-indicators and
-              suggested activities mapped to Low / Medium / High score levels.
-            </p>
-          </div>
         </div>
       </section>
 
