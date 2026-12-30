@@ -1,0 +1,1515 @@
+{
+ "mapTitle": "Interactive Village Map",
+ "aboutBody": "The Ganga River Basin Microplan is a comprehensive assessment initiative that evaluates villages along the river on critical parameters including community awareness, sanitation, agriculture practices, biodiversity conservation, renewable energy adoption, and more. Each village is scored on a 1-5 scale across 9 categories, enabling targeted interventions and solutions.",
+ "heroImage": "https://images.unsplash.com/photo-1576516816755-705b4b24df2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxHYW5nZXMlMjByaXZlciUyMEluZGlhJTIwbGFuZHNjYXBlfGVufDF8fHx8MTc3MjQ0NjM2N3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+ "heroTitle": "Village Microplaning",
+ "solutions": [
+  {
+   "sNo": 1,
+   "indicator": "Community Awareness",
+   "solutionsLow": [
+    "Organize intensive village-level meetings, street rallies (Prabhat Pheri), and street plays (Nukkad Natak) to build awareness.",
+    "Conduct school-level essay, painting, and quiz competitions to sensitize the younger generation.",
+    "Install informative wall paintings, billboards, and posters in key public spaces.",
+    "Liaise with local government lines and NGOs to distribute brochures and booklets."
+   ],
+   "subIndicator": "Awareness of key biodiversity species and ecological importance",
+   "indicatorCode": "MP01",
+   "solutionsHigh": [
+    "Train local youth and community members as certified environment leaders to train others.",
+    "Liaise with district administration for implementing high-impact, state-level awareness programs.",
+    "Establish local community resource centers to monitor environmental indicators."
+   ],
+   "solutionsMedium": [
+    "Conduct regular audio-visual sessions, documentary screenings, and interactive workshops.",
+    "Establish village-level eco-clubs and volunteer task forces (Ganga Praharis) for active messaging.",
+    "Organize exposure visits to successfully transitioned model villages.",
+    "Engage religious and community leaders to influence positive behavior."
+   ],
+   "subIndicatorCode": "MP0101"
+  },
+  {
+   "sNo": 2,
+   "indicator": "Community Awareness",
+   "solutionsLow": [
+    "Organize intensive village-level meetings, street rallies (Prabhat Pheri), and street plays (Nukkad Natak) to build awareness.",
+    "Conduct school-level essay, painting, and quiz competitions to sensitize the younger generation.",
+    "Install informative wall paintings, billboards, and posters in key public spaces.",
+    "Liaise with local government lines and NGOs to distribute brochures and booklets."
+   ],
+   "subIndicator": "Awareness of ecosystem services provided by the river",
+   "indicatorCode": "MP01",
+   "solutionsHigh": [
+    "Train local youth and community members as certified environment leaders to train others.",
+    "Liaise with district administration for implementing high-impact, state-level awareness programs.",
+    "Establish local community resource centers to monitor environmental indicators."
+   ],
+   "solutionsMedium": [
+    "Conduct regular audio-visual sessions, documentary screenings, and interactive workshops.",
+    "Establish village-level eco-clubs and volunteer task forces (Ganga Praharis) for active messaging.",
+    "Organize exposure visits to successfully transitioned model villages.",
+    "Engage religious and community leaders to influence positive behavior."
+   ],
+   "subIndicatorCode": "MP0102"
+  },
+  {
+   "sNo": 3,
+   "indicator": "Community Awareness",
+   "solutionsLow": [
+    "Organize intensive village-level meetings, street rallies (Prabhat Pheri), and street plays (Nukkad Natak) to build awareness.",
+    "Conduct school-level essay, painting, and quiz competitions to sensitize the younger generation.",
+    "Install informative wall paintings, billboards, and posters in key public spaces.",
+    "Liaise with local government lines and NGOs to distribute brochures and booklets."
+   ],
+   "subIndicator": "Awareness of threats to river ecosystems and biodiversity",
+   "indicatorCode": "MP01",
+   "solutionsHigh": [
+    "Train local youth and community members as certified environment leaders to train others.",
+    "Liaise with district administration for implementing high-impact, state-level awareness programs.",
+    "Establish local community resource centers to monitor environmental indicators."
+   ],
+   "solutionsMedium": [
+    "Conduct regular audio-visual sessions, documentary screenings, and interactive workshops.",
+    "Establish village-level eco-clubs and volunteer task forces (Ganga Praharis) for active messaging.",
+    "Organize exposure visits to successfully transitioned model villages.",
+    "Engage religious and community leaders to influence positive behavior."
+   ],
+   "subIndicatorCode": "MP0103"
+  },
+  {
+   "sNo": 4,
+   "indicator": "Community Awareness",
+   "solutionsLow": [
+    "Organize intensive village-level meetings, street rallies (Prabhat Pheri), and street plays (Nukkad Natak) to build awareness.",
+    "Conduct school-level essay, painting, and quiz competitions to sensitize the younger generation.",
+    "Install informative wall paintings, billboards, and posters in key public spaces.",
+    "Liaise with local government lines and NGOs to distribute brochures and booklets."
+   ],
+   "subIndicator": "Awareness of impacts of pesticides and fertilizers on biodiversity",
+   "indicatorCode": "MP01",
+   "solutionsHigh": [
+    "Train local youth and community members as certified environment leaders to train others.",
+    "Liaise with district administration for implementing high-impact, state-level awareness programs.",
+    "Establish local community resource centers to monitor environmental indicators."
+   ],
+   "solutionsMedium": [
+    "Conduct regular audio-visual sessions, documentary screenings, and interactive workshops.",
+    "Establish village-level eco-clubs and volunteer task forces (Ganga Praharis) for active messaging.",
+    "Organize exposure visits to successfully transitioned model villages.",
+    "Engage religious and community leaders to influence positive behavior."
+   ],
+   "subIndicatorCode": "MP0104"
+  },
+  {
+   "sNo": 5,
+   "indicator": "Community Awareness",
+   "solutionsLow": [
+    "Organize intensive village-level meetings, street rallies (Prabhat Pheri), and street plays (Nukkad Natak) to build awareness.",
+    "Conduct school-level essay, painting, and quiz competitions to sensitize the younger generation.",
+    "Install informative wall paintings, billboards, and posters in key public spaces.",
+    "Liaise with local government lines and NGOs to distribute brochures and booklets."
+   ],
+   "subIndicator": "Awareness of sanitation and waste management practices",
+   "indicatorCode": "MP01",
+   "solutionsHigh": [
+    "Train local youth and community members as certified environment leaders to train others.",
+    "Liaise with district administration for implementing high-impact, state-level awareness programs.",
+    "Establish local community resource centers to monitor environmental indicators."
+   ],
+   "solutionsMedium": [
+    "Conduct regular audio-visual sessions, documentary screenings, and interactive workshops.",
+    "Establish village-level eco-clubs and volunteer task forces (Ganga Praharis) for active messaging.",
+    "Organize exposure visits to successfully transitioned model villages.",
+    "Engage religious and community leaders to influence positive behavior."
+   ],
+   "subIndicatorCode": "MP0105"
+  },
+  {
+   "sNo": 6,
+   "indicator": "Community Awareness",
+   "solutionsLow": [
+    "Organize intensive village-level meetings, street rallies (Prabhat Pheri), and street plays (Nukkad Natak) to build awareness.",
+    "Conduct school-level essay, painting, and quiz competitions to sensitize the younger generation.",
+    "Install informative wall paintings, billboards, and posters in key public spaces.",
+    "Liaise with local government lines and NGOs to distribute brochures and booklets."
+   ],
+   "subIndicator": "Awareness and adoption of clean energy alternatives",
+   "indicatorCode": "MP01",
+   "solutionsHigh": [
+    "Train local youth and community members as certified environment leaders to train others.",
+    "Liaise with district administration for implementing high-impact, state-level awareness programs.",
+    "Establish local community resource centers to monitor environmental indicators."
+   ],
+   "solutionsMedium": [
+    "Conduct regular audio-visual sessions, documentary screenings, and interactive workshops.",
+    "Establish village-level eco-clubs and volunteer task forces (Ganga Praharis) for active messaging.",
+    "Organize exposure visits to successfully transitioned model villages.",
+    "Engage religious and community leaders to influence positive behavior."
+   ],
+   "subIndicatorCode": "MP0106"
+  },
+  {
+   "sNo": 7,
+   "indicator": "Community Awareness",
+   "solutionsLow": [
+    "Organize intensive village-level meetings, street rallies (Prabhat Pheri), and street plays (Nukkad Natak) to build awareness.",
+    "Conduct school-level essay, painting, and quiz competitions to sensitize the younger generation.",
+    "Install informative wall paintings, billboards, and posters in key public spaces.",
+    "Liaise with local government lines and NGOs to distribute brochures and booklets."
+   ],
+   "subIndicator": "Awareness of government programmes",
+   "indicatorCode": "MP01",
+   "solutionsHigh": [
+    "Train local youth and community members as certified environment leaders to train others.",
+    "Liaise with district administration for implementing high-impact, state-level awareness programs.",
+    "Establish local community resource centers to monitor environmental indicators."
+   ],
+   "solutionsMedium": [
+    "Conduct regular audio-visual sessions, documentary screenings, and interactive workshops.",
+    "Establish village-level eco-clubs and volunteer task forces (Ganga Praharis) for active messaging.",
+    "Organize exposure visits to successfully transitioned model villages.",
+    "Engage religious and community leaders to influence positive behavior."
+   ],
+   "subIndicatorCode": "MP0107"
+  },
+  {
+   "sNo": 8,
+   "indicator": "Community Based Institution",
+   "solutionsLow": [
+    "Initiate the formation of self-help groups (SHGs), Joint Forest Management Committees, or Biodiversity Management Committees (BMCs).",
+    "Conduct capacity-building training on leadership, bookkeeping, and group dynamics for institutional heads.",
+    "Mobilize community members through door-to-door visits to explain CBO benefits.",
+    "Collaborate with the local Panchayat to secure meeting spaces."
+   ],
+   "subIndicator": "Presence and functionality of community institutions (SHGs, Panchayat, local groups)",
+   "indicatorCode": "MP02",
+   "solutionsHigh": [
+    "Establish direct institutional linkages with government departments and national schemes.",
+    "Set up dedicated community funds to finance local development and conservation projects.",
+    "Establish cross-village networks of CBOs to share best practices and resources."
+   ],
+   "solutionsMedium": [
+    "Establish strict schedules for weekly or bi-weekly meetings and document minutes.",
+    "Ensure mandatory representation and active participation of women, youth, and marginal sections.",
+    "Align CBO activities with local development plans and Panchayat goals.",
+    "Provide skill-upgradation workshops for active members."
+   ],
+   "subIndicatorCode": "MP0201"
+  },
+  {
+   "sNo": 9,
+   "indicator": "Community Based Institution",
+   "solutionsLow": [
+    "Initiate the formation of self-help groups (SHGs), Joint Forest Management Committees, or Biodiversity Management Committees (BMCs).",
+    "Conduct capacity-building training on leadership, bookkeeping, and group dynamics for institutional heads.",
+    "Mobilize community members through door-to-door visits to explain CBO benefits.",
+    "Collaborate with the local Panchayat to secure meeting spaces."
+   ],
+   "subIndicator": "Community participation in village planning processes",
+   "indicatorCode": "MP02",
+   "solutionsHigh": [
+    "Establish direct institutional linkages with government departments and national schemes.",
+    "Set up dedicated community funds to finance local development and conservation projects.",
+    "Establish cross-village networks of CBOs to share best practices and resources."
+   ],
+   "solutionsMedium": [
+    "Establish strict schedules for weekly or bi-weekly meetings and document minutes.",
+    "Ensure mandatory representation and active participation of women, youth, and marginal sections.",
+    "Align CBO activities with local development plans and Panchayat goals.",
+    "Provide skill-upgradation workshops for active members."
+   ],
+   "subIndicatorCode": "MP0202"
+  },
+  {
+   "sNo": 10,
+   "indicator": "Community Based Institution",
+   "solutionsLow": [
+    "Initiate the formation of self-help groups (SHGs), Joint Forest Management Committees, or Biodiversity Management Committees (BMCs).",
+    "Conduct capacity-building training on leadership, bookkeeping, and group dynamics for institutional heads.",
+    "Mobilize community members through door-to-door visits to explain CBO benefits.",
+    "Collaborate with the local Panchayat to secure meeting spaces."
+   ],
+   "subIndicator": "Presence and functionality of Biodiversity Management Committee (BMC)",
+   "indicatorCode": "MP02",
+   "solutionsHigh": [
+    "Establish direct institutional linkages with government departments and national schemes.",
+    "Set up dedicated community funds to finance local development and conservation projects.",
+    "Establish cross-village networks of CBOs to share best practices and resources."
+   ],
+   "solutionsMedium": [
+    "Establish strict schedules for weekly or bi-weekly meetings and document minutes.",
+    "Ensure mandatory representation and active participation of women, youth, and marginal sections.",
+    "Align CBO activities with local development plans and Panchayat goals.",
+    "Provide skill-upgradation workshops for active members."
+   ],
+   "subIndicatorCode": "MP0203"
+  },
+  {
+   "sNo": 11,
+   "indicator": "Community Based Institution",
+   "solutionsLow": [
+    "Initiate the formation of self-help groups (SHGs), Joint Forest Management Committees, or Biodiversity Management Committees (BMCs).",
+    "Conduct capacity-building training on leadership, bookkeeping, and group dynamics for institutional heads.",
+    "Mobilize community members through door-to-door visits to explain CBO benefits.",
+    "Collaborate with the local Panchayat to secure meeting spaces."
+   ],
+   "subIndicator": "Institutional linkages with government departments and schemes",
+   "indicatorCode": "MP02",
+   "solutionsHigh": [
+    "Establish direct institutional linkages with government departments and national schemes.",
+    "Set up dedicated community funds to finance local development and conservation projects.",
+    "Establish cross-village networks of CBOs to share best practices and resources."
+   ],
+   "solutionsMedium": [
+    "Establish strict schedules for weekly or bi-weekly meetings and document minutes.",
+    "Ensure mandatory representation and active participation of women, youth, and marginal sections.",
+    "Align CBO activities with local development plans and Panchayat goals.",
+    "Provide skill-upgradation workshops for active members."
+   ],
+   "subIndicatorCode": "MP0204"
+  },
+  {
+   "sNo": 12,
+   "indicator": "Community Based Institution",
+   "solutionsLow": [
+    "Initiate the formation of self-help groups (SHGs), Joint Forest Management Committees, or Biodiversity Management Committees (BMCs).",
+    "Conduct capacity-building training on leadership, bookkeeping, and group dynamics for institutional heads.",
+    "Mobilize community members through door-to-door visits to explain CBO benefits.",
+    "Collaborate with the local Panchayat to secure meeting spaces."
+   ],
+   "subIndicator": "Capacity of local institutions to support biodiversity conservation and village development",
+   "indicatorCode": "MP02",
+   "solutionsHigh": [
+    "Establish direct institutional linkages with government departments and national schemes.",
+    "Set up dedicated community funds to finance local development and conservation projects.",
+    "Establish cross-village networks of CBOs to share best practices and resources."
+   ],
+   "solutionsMedium": [
+    "Establish strict schedules for weekly or bi-weekly meetings and document minutes.",
+    "Ensure mandatory representation and active participation of women, youth, and marginal sections.",
+    "Align CBO activities with local development plans and Panchayat goals.",
+    "Provide skill-upgradation workshops for active members."
+   ],
+   "subIndicatorCode": "MP0205"
+  },
+  {
+   "sNo": 13,
+   "indicator": "Hygiene and Sanitation",
+   "solutionsLow": [
+    "Launch intensive village cleanliness drives (Swachhta Abhiyan) targeting common dumpsites.",
+    "Ensure 100% individual household latrine (IHHL) coverage through government schemes.",
+    "Conduct wall writing campaigns to discourage open defecation and open urination.",
+    "Liaise with district authorities to build public toilets at crowded hubs."
+   ],
+   "subIndicator": "Overall cleanliness of village and public spaces",
+   "indicatorCode": "MP03",
+   "solutionsHigh": [
+    "Establish decentralized MRF (Material Recovery Facility) for plastic recycling and sale.",
+    "Build constructed wetlands or phytorid systems for community wastewater treatment.",
+    "Establish a self-sustaining cooperative model for public toilet maintenance and user-charge collection."
+   ],
+   "solutionsMedium": [
+    "Establish a segregated solid waste collection system with separate wet and dry dustbins.",
+    "Build community compost pits for biodegradable waste processing.",
+    "Introduce regular greywater and drainage cleaning schedules using organic cleansers.",
+    "Organize regular health camps to emphasize the link between sanitation and health."
+   ],
+   "subIndicatorCode": "MP0301"
+  },
+  {
+   "sNo": 14,
+   "indicator": "Hygiene and Sanitation",
+   "solutionsLow": [
+    "Launch intensive village cleanliness drives (Swachhta Abhiyan) targeting common dumpsites.",
+    "Ensure 100% individual household latrine (IHHL) coverage through government schemes.",
+    "Conduct wall writing campaigns to discourage open defecation and open urination.",
+    "Liaise with district authorities to build public toilets at crowded hubs."
+   ],
+   "subIndicator": "Toilet coverage and ODF status",
+   "indicatorCode": "MP03",
+   "solutionsHigh": [
+    "Establish decentralized MRF (Material Recovery Facility) for plastic recycling and sale.",
+    "Build constructed wetlands or phytorid systems for community wastewater treatment.",
+    "Establish a self-sustaining cooperative model for public toilet maintenance and user-charge collection."
+   ],
+   "solutionsMedium": [
+    "Establish a segregated solid waste collection system with separate wet and dry dustbins.",
+    "Build community compost pits for biodegradable waste processing.",
+    "Introduce regular greywater and drainage cleaning schedules using organic cleansers.",
+    "Organize regular health camps to emphasize the link between sanitation and health."
+   ],
+   "subIndicatorCode": "MP0302"
+  },
+  {
+   "sNo": 15,
+   "indicator": "Hygiene and Sanitation",
+   "solutionsLow": [
+    "Launch intensive village cleanliness drives (Swachhta Abhiyan) targeting common dumpsites.",
+    "Ensure 100% individual household latrine (IHHL) coverage through government schemes.",
+    "Conduct wall writing campaigns to discourage open defecation and open urination.",
+    "Liaise with district authorities to build public toilets at crowded hubs."
+   ],
+   "subIndicator": "Community sanitation facilities",
+   "indicatorCode": "MP03",
+   "solutionsHigh": [
+    "Establish decentralized MRF (Material Recovery Facility) for plastic recycling and sale.",
+    "Build constructed wetlands or phytorid systems for community wastewater treatment.",
+    "Establish a self-sustaining cooperative model for public toilet maintenance and user-charge collection."
+   ],
+   "solutionsMedium": [
+    "Establish a segregated solid waste collection system with separate wet and dry dustbins.",
+    "Build community compost pits for biodegradable waste processing.",
+    "Introduce regular greywater and drainage cleaning schedules using organic cleansers.",
+    "Organize regular health camps to emphasize the link between sanitation and health."
+   ],
+   "subIndicatorCode": "MP0303"
+  },
+  {
+   "sNo": 16,
+   "indicator": "Hygiene and Sanitation",
+   "solutionsLow": [
+    "Launch intensive village cleanliness drives (Swachhta Abhiyan) targeting common dumpsites.",
+    "Ensure 100% individual household latrine (IHHL) coverage through government schemes.",
+    "Conduct wall writing campaigns to discourage open defecation and open urination.",
+    "Liaise with district authorities to build public toilets at crowded hubs."
+   ],
+   "subIndicator": "Waste collection infrastructure",
+   "indicatorCode": "MP03",
+   "solutionsHigh": [
+    "Establish decentralized MRF (Material Recovery Facility) for plastic recycling and sale.",
+    "Build constructed wetlands or phytorid systems for community wastewater treatment.",
+    "Establish a self-sustaining cooperative model for public toilet maintenance and user-charge collection."
+   ],
+   "solutionsMedium": [
+    "Establish a segregated solid waste collection system with separate wet and dry dustbins.",
+    "Build community compost pits for biodegradable waste processing.",
+    "Introduce regular greywater and drainage cleaning schedules using organic cleansers.",
+    "Organize regular health camps to emphasize the link between sanitation and health."
+   ],
+   "subIndicatorCode": "MP0304"
+  },
+  {
+   "sNo": 17,
+   "indicator": "Hygiene and Sanitation",
+   "solutionsLow": [
+    "Launch intensive village cleanliness drives (Swachhta Abhiyan) targeting common dumpsites.",
+    "Ensure 100% individual household latrine (IHHL) coverage through government schemes.",
+    "Conduct wall writing campaigns to discourage open defecation and open urination.",
+    "Liaise with district authorities to build public toilets at crowded hubs."
+   ],
+   "subIndicator": "Waste management facilities",
+   "indicatorCode": "MP03",
+   "solutionsHigh": [
+    "Establish decentralized MRF (Material Recovery Facility) for plastic recycling and sale.",
+    "Build constructed wetlands or phytorid systems for community wastewater treatment.",
+    "Establish a self-sustaining cooperative model for public toilet maintenance and user-charge collection."
+   ],
+   "solutionsMedium": [
+    "Establish a segregated solid waste collection system with separate wet and dry dustbins.",
+    "Build community compost pits for biodegradable waste processing.",
+    "Introduce regular greywater and drainage cleaning schedules using organic cleansers.",
+    "Organize regular health camps to emphasize the link between sanitation and health."
+   ],
+   "subIndicatorCode": "MP0305"
+  },
+  {
+   "sNo": 18,
+   "indicator": "Hygiene and Sanitation",
+   "solutionsLow": [
+    "Launch intensive village cleanliness drives (Swachhta Abhiyan) targeting common dumpsites.",
+    "Ensure 100% individual household latrine (IHHL) coverage through government schemes.",
+    "Conduct wall writing campaigns to discourage open defecation and open urination.",
+    "Liaise with district authorities to build public toilets at crowded hubs."
+   ],
+   "subIndicator": "Waste segregation at source",
+   "indicatorCode": "MP03",
+   "solutionsHigh": [
+    "Establish decentralized MRF (Material Recovery Facility) for plastic recycling and sale.",
+    "Build constructed wetlands or phytorid systems for community wastewater treatment.",
+    "Establish a self-sustaining cooperative model for public toilet maintenance and user-charge collection."
+   ],
+   "solutionsMedium": [
+    "Establish a segregated solid waste collection system with separate wet and dry dustbins.",
+    "Build community compost pits for biodegradable waste processing.",
+    "Introduce regular greywater and drainage cleaning schedules using organic cleansers.",
+    "Organize regular health camps to emphasize the link between sanitation and health."
+   ],
+   "subIndicatorCode": "MP0306"
+  },
+  {
+   "sNo": 19,
+   "indicator": "Hygiene and Sanitation",
+   "solutionsLow": [
+    "Launch intensive village cleanliness drives (Swachhta Abhiyan) targeting common dumpsites.",
+    "Ensure 100% individual household latrine (IHHL) coverage through government schemes.",
+    "Conduct wall writing campaigns to discourage open defecation and open urination.",
+    "Liaise with district authorities to build public toilets at crowded hubs."
+   ],
+   "subIndicator": "Wastewater and drainage management",
+   "indicatorCode": "MP03",
+   "solutionsHigh": [
+    "Establish decentralized MRF (Material Recovery Facility) for plastic recycling and sale.",
+    "Build constructed wetlands or phytorid systems for community wastewater treatment.",
+    "Establish a self-sustaining cooperative model for public toilet maintenance and user-charge collection."
+   ],
+   "solutionsMedium": [
+    "Establish a segregated solid waste collection system with separate wet and dry dustbins.",
+    "Build community compost pits for biodegradable waste processing.",
+    "Introduce regular greywater and drainage cleaning schedules using organic cleansers.",
+    "Organize regular health camps to emphasize the link between sanitation and health."
+   ],
+   "subIndicatorCode": "MP0307"
+  },
+  {
+   "sNo": 20,
+   "indicator": "Hygiene and Sanitation",
+   "solutionsLow": [
+    "Launch intensive village cleanliness drives (Swachhta Abhiyan) targeting common dumpsites.",
+    "Ensure 100% individual household latrine (IHHL) coverage through government schemes.",
+    "Conduct wall writing campaigns to discourage open defecation and open urination.",
+    "Liaise with district authorities to build public toilets at crowded hubs."
+   ],
+   "subIndicator": "Community participation in sanitation initiatives",
+   "indicatorCode": "MP03",
+   "solutionsHigh": [
+    "Establish decentralized MRF (Material Recovery Facility) for plastic recycling and sale.",
+    "Build constructed wetlands or phytorid systems for community wastewater treatment.",
+    "Establish a self-sustaining cooperative model for public toilet maintenance and user-charge collection."
+   ],
+   "solutionsMedium": [
+    "Establish a segregated solid waste collection system with separate wet and dry dustbins.",
+    "Build community compost pits for biodegradable waste processing.",
+    "Introduce regular greywater and drainage cleaning schedules using organic cleansers.",
+    "Organize regular health camps to emphasize the link between sanitation and health."
+   ],
+   "subIndicatorCode": "MP0308"
+  },
+  {
+   "sNo": 21,
+   "indicator": "Livelihood and Skill Development",
+   "solutionsLow": [
+    "Organize baseline skill-assessment camps to identify youth and women aspirations.",
+    "Connect eligible villagers to state skill-development missions and livelihood programs.",
+    "Form livelihood-specific self-help groups and provide micro-credit linkages.",
+    "Provide fundamental vocational training (tailoring, organic food processing, handicrafts)."
+   ],
+   "subIndicator": "Coverage under livelihood schemes",
+   "indicatorCode": "MP04",
+   "solutionsHigh": [
+    "Establish direct digital marketing and e-commerce linkages for local products.",
+    "Facilitate organic and fair-trade certifications to fetch premium prices in urban markets.",
+    "Form micro-enterprises and community co-operatives for sustainable value addition."
+   ],
+   "solutionsMedium": [
+    "Promote sustainable, nature-based alternative livelihoods (mushroom cultivation, honey harvesting, eco-tourism).",
+    "Form farmer producer organizations (FPOs) and artisanal cooperatives to purchase inputs in bulk.",
+    "Establish local marketing hubs or stalls for selling village products.",
+    "Organize business management and financial literacy workshops."
+   ],
+   "subIndicatorCode": "MP0401"
+  },
+  {
+   "sNo": 22,
+   "indicator": "Livelihood and Skill Development",
+   "solutionsLow": [
+    "Organize baseline skill-assessment camps to identify youth and women aspirations.",
+    "Connect eligible villagers to state skill-development missions and livelihood programs.",
+    "Form livelihood-specific self-help groups and provide micro-credit linkages.",
+    "Provide fundamental vocational training (tailoring, organic food processing, handicrafts)."
+   ],
+   "subIndicator": "Alternative livelihood opportunities",
+   "indicatorCode": "MP04",
+   "solutionsHigh": [
+    "Establish direct digital marketing and e-commerce linkages for local products.",
+    "Facilitate organic and fair-trade certifications to fetch premium prices in urban markets.",
+    "Form micro-enterprises and community co-operatives for sustainable value addition."
+   ],
+   "solutionsMedium": [
+    "Promote sustainable, nature-based alternative livelihoods (mushroom cultivation, honey harvesting, eco-tourism).",
+    "Form farmer producer organizations (FPOs) and artisanal cooperatives to purchase inputs in bulk.",
+    "Establish local marketing hubs or stalls for selling village products.",
+    "Organize business management and financial literacy workshops."
+   ],
+   "subIndicatorCode": "MP0402"
+  },
+  {
+   "sNo": 23,
+   "indicator": "Livelihood and Skill Development",
+   "solutionsLow": [
+    "Organize baseline skill-assessment camps to identify youth and women aspirations.",
+    "Connect eligible villagers to state skill-development missions and livelihood programs.",
+    "Form livelihood-specific self-help groups and provide micro-credit linkages.",
+    "Provide fundamental vocational training (tailoring, organic food processing, handicrafts)."
+   ],
+   "subIndicator": "Skill development opportunities",
+   "indicatorCode": "MP04",
+   "solutionsHigh": [
+    "Establish direct digital marketing and e-commerce linkages for local products.",
+    "Facilitate organic and fair-trade certifications to fetch premium prices in urban markets.",
+    "Form micro-enterprises and community co-operatives for sustainable value addition."
+   ],
+   "solutionsMedium": [
+    "Promote sustainable, nature-based alternative livelihoods (mushroom cultivation, honey harvesting, eco-tourism).",
+    "Form farmer producer organizations (FPOs) and artisanal cooperatives to purchase inputs in bulk.",
+    "Establish local marketing hubs or stalls for selling village products.",
+    "Organize business management and financial literacy workshops."
+   ],
+   "subIndicatorCode": "MP0403"
+  },
+  {
+   "sNo": 24,
+   "indicator": "Livelihood and Skill Development",
+   "solutionsLow": [
+    "Organize baseline skill-assessment camps to identify youth and women aspirations.",
+    "Connect eligible villagers to state skill-development missions and livelihood programs.",
+    "Form livelihood-specific self-help groups and provide micro-credit linkages.",
+    "Provide fundamental vocational training (tailoring, organic food processing, handicrafts)."
+   ],
+   "subIndicator": "Community participation in livelihood development",
+   "indicatorCode": "MP04",
+   "solutionsHigh": [
+    "Establish direct digital marketing and e-commerce linkages for local products.",
+    "Facilitate organic and fair-trade certifications to fetch premium prices in urban markets.",
+    "Form micro-enterprises and community co-operatives for sustainable value addition."
+   ],
+   "solutionsMedium": [
+    "Promote sustainable, nature-based alternative livelihoods (mushroom cultivation, honey harvesting, eco-tourism).",
+    "Form farmer producer organizations (FPOs) and artisanal cooperatives to purchase inputs in bulk.",
+    "Establish local marketing hubs or stalls for selling village products.",
+    "Organize business management and financial literacy workshops."
+   ],
+   "subIndicatorCode": "MP0404"
+  },
+  {
+   "sNo": 25,
+   "indicator": "Livelihood and Skill Development",
+   "solutionsLow": [
+    "Organize baseline skill-assessment camps to identify youth and women aspirations.",
+    "Connect eligible villagers to state skill-development missions and livelihood programs.",
+    "Form livelihood-specific self-help groups and provide micro-credit linkages.",
+    "Provide fundamental vocational training (tailoring, organic food processing, handicrafts)."
+   ],
+   "subIndicator": "Awareness of livelihood promotion programmes",
+   "indicatorCode": "MP04",
+   "solutionsHigh": [
+    "Establish direct digital marketing and e-commerce linkages for local products.",
+    "Facilitate organic and fair-trade certifications to fetch premium prices in urban markets.",
+    "Form micro-enterprises and community co-operatives for sustainable value addition."
+   ],
+   "solutionsMedium": [
+    "Promote sustainable, nature-based alternative livelihoods (mushroom cultivation, honey harvesting, eco-tourism).",
+    "Form farmer producer organizations (FPOs) and artisanal cooperatives to purchase inputs in bulk.",
+    "Establish local marketing hubs or stalls for selling village products.",
+    "Organize business management and financial literacy workshops."
+   ],
+   "subIndicatorCode": "MP0405"
+  },
+  {
+   "sNo": 26,
+   "indicator": "Livelihood and Skill Development",
+   "solutionsLow": [
+    "Organize baseline skill-assessment camps to identify youth and women aspirations.",
+    "Connect eligible villagers to state skill-development missions and livelihood programs.",
+    "Form livelihood-specific self-help groups and provide micro-credit linkages.",
+    "Provide fundamental vocational training (tailoring, organic food processing, handicrafts)."
+   ],
+   "subIndicator": "Sustainable livelihood practices",
+   "indicatorCode": "MP04",
+   "solutionsHigh": [
+    "Establish direct digital marketing and e-commerce linkages for local products.",
+    "Facilitate organic and fair-trade certifications to fetch premium prices in urban markets.",
+    "Form micro-enterprises and community co-operatives for sustainable value addition."
+   ],
+   "solutionsMedium": [
+    "Promote sustainable, nature-based alternative livelihoods (mushroom cultivation, honey harvesting, eco-tourism).",
+    "Form farmer producer organizations (FPOs) and artisanal cooperatives to purchase inputs in bulk.",
+    "Establish local marketing hubs or stalls for selling village products.",
+    "Organize business management and financial literacy workshops."
+   ],
+   "subIndicatorCode": "MP0406"
+  },
+  {
+   "sNo": 27,
+   "indicator": "Livelihood and Skill Development",
+   "solutionsLow": [
+    "Organize baseline skill-assessment camps to identify youth and women aspirations.",
+    "Connect eligible villagers to state skill-development missions and livelihood programs.",
+    "Form livelihood-specific self-help groups and provide micro-credit linkages.",
+    "Provide fundamental vocational training (tailoring, organic food processing, handicrafts)."
+   ],
+   "subIndicator": "Income diversification",
+   "indicatorCode": "MP04",
+   "solutionsHigh": [
+    "Establish direct digital marketing and e-commerce linkages for local products.",
+    "Facilitate organic and fair-trade certifications to fetch premium prices in urban markets.",
+    "Form micro-enterprises and community co-operatives for sustainable value addition."
+   ],
+   "solutionsMedium": [
+    "Promote sustainable, nature-based alternative livelihoods (mushroom cultivation, honey harvesting, eco-tourism).",
+    "Form farmer producer organizations (FPOs) and artisanal cooperatives to purchase inputs in bulk.",
+    "Establish local marketing hubs or stalls for selling village products.",
+    "Organize business management and financial literacy workshops."
+   ],
+   "subIndicatorCode": "MP0407"
+  },
+  {
+   "sNo": 28,
+   "indicator": "Renewable Energy",
+   "solutionsLow": [
+    "Distribute fuel-efficient clean cookstoves (Chulha) and promote smokeless kitchens.",
+    "Organize LPG connection registration camps under government subsidy schemes.",
+    "Conduct solar street light mapping for important public areas.",
+    "Run campaigns highlighting health and environmental impacts of biomass burning."
+   ],
+   "subIndicator": "Access to clean cooking fuels",
+   "indicatorCode": "MP05",
+   "solutionsHigh": [
+    "Transition agricultural irrigation pumps to solar-powered systems.",
+    "Establish solar micro-grids for self-sufficient village electricity.",
+    "Transition community centers, schools, and health clinics to 100% solar power."
+   ],
+   "solutionsMedium": [
+    "Install solar home lighting systems and solar lanterns for low-income households.",
+    "Set up community biogas (gobar gas) plants linked to common dairy sheds.",
+    "Provide technical training to local youth for solar system installation and repair.",
+    "Advocate for solar energy subsidies in local administrative meetings."
+   ],
+   "subIndicatorCode": "MP0501"
+  },
+  {
+   "sNo": 29,
+   "indicator": "Renewable Energy",
+   "solutionsLow": [
+    "Distribute fuel-efficient clean cookstoves (Chulha) and promote smokeless kitchens.",
+    "Organize LPG connection registration camps under government subsidy schemes.",
+    "Conduct solar street light mapping for important public areas.",
+    "Run campaigns highlighting health and environmental impacts of biomass burning."
+   ],
+   "subIndicator": "Dependence on biomass fuels",
+   "indicatorCode": "MP05",
+   "solutionsHigh": [
+    "Transition agricultural irrigation pumps to solar-powered systems.",
+    "Establish solar micro-grids for self-sufficient village electricity.",
+    "Transition community centers, schools, and health clinics to 100% solar power."
+   ],
+   "solutionsMedium": [
+    "Install solar home lighting systems and solar lanterns for low-income households.",
+    "Set up community biogas (gobar gas) plants linked to common dairy sheds.",
+    "Provide technical training to local youth for solar system installation and repair.",
+    "Advocate for solar energy subsidies in local administrative meetings."
+   ],
+   "subIndicatorCode": "MP0502"
+  },
+  {
+   "sNo": 30,
+   "indicator": "Renewable Energy",
+   "solutionsLow": [
+    "Distribute fuel-efficient clean cookstoves (Chulha) and promote smokeless kitchens.",
+    "Organize LPG connection registration camps under government subsidy schemes.",
+    "Conduct solar street light mapping for important public areas.",
+    "Run campaigns highlighting health and environmental impacts of biomass burning."
+   ],
+   "subIndicator": "Adoption of renewable energy technologies",
+   "indicatorCode": "MP05",
+   "solutionsHigh": [
+    "Transition agricultural irrigation pumps to solar-powered systems.",
+    "Establish solar micro-grids for self-sufficient village electricity.",
+    "Transition community centers, schools, and health clinics to 100% solar power."
+   ],
+   "solutionsMedium": [
+    "Install solar home lighting systems and solar lanterns for low-income households.",
+    "Set up community biogas (gobar gas) plants linked to common dairy sheds.",
+    "Provide technical training to local youth for solar system installation and repair.",
+    "Advocate for solar energy subsidies in local administrative meetings."
+   ],
+   "subIndicatorCode": "MP0503"
+  },
+  {
+   "sNo": 31,
+   "indicator": "Renewable Energy",
+   "solutionsLow": [
+    "Distribute fuel-efficient clean cookstoves (Chulha) and promote smokeless kitchens.",
+    "Organize LPG connection registration camps under government subsidy schemes.",
+    "Conduct solar street light mapping for important public areas.",
+    "Run campaigns highlighting health and environmental impacts of biomass burning."
+   ],
+   "subIndicator": "Availability of alternative energy infrastructure",
+   "indicatorCode": "MP05",
+   "solutionsHigh": [
+    "Transition agricultural irrigation pumps to solar-powered systems.",
+    "Establish solar micro-grids for self-sufficient village electricity.",
+    "Transition community centers, schools, and health clinics to 100% solar power."
+   ],
+   "solutionsMedium": [
+    "Install solar home lighting systems and solar lanterns for low-income households.",
+    "Set up community biogas (gobar gas) plants linked to common dairy sheds.",
+    "Provide technical training to local youth for solar system installation and repair.",
+    "Advocate for solar energy subsidies in local administrative meetings."
+   ],
+   "subIndicatorCode": "MP0504"
+  },
+  {
+   "sNo": 32,
+   "indicator": "Renewable Energy",
+   "solutionsLow": [
+    "Distribute fuel-efficient clean cookstoves (Chulha) and promote smokeless kitchens.",
+    "Organize LPG connection registration camps under government subsidy schemes.",
+    "Conduct solar street light mapping for important public areas.",
+    "Run campaigns highlighting health and environmental impacts of biomass burning."
+   ],
+   "subIndicator": "Access to clean energy schemes",
+   "indicatorCode": "MP05",
+   "solutionsHigh": [
+    "Transition agricultural irrigation pumps to solar-powered systems.",
+    "Establish solar micro-grids for self-sufficient village electricity.",
+    "Transition community centers, schools, and health clinics to 100% solar power."
+   ],
+   "solutionsMedium": [
+    "Install solar home lighting systems and solar lanterns for low-income households.",
+    "Set up community biogas (gobar gas) plants linked to common dairy sheds.",
+    "Provide technical training to local youth for solar system installation and repair.",
+    "Advocate for solar energy subsidies in local administrative meetings."
+   ],
+   "subIndicatorCode": "MP0505"
+  },
+  {
+   "sNo": 33,
+   "indicator": "Renewable Energy",
+   "solutionsLow": [
+    "Distribute fuel-efficient clean cookstoves (Chulha) and promote smokeless kitchens.",
+    "Organize LPG connection registration camps under government subsidy schemes.",
+    "Conduct solar street light mapping for important public areas.",
+    "Run campaigns highlighting health and environmental impacts of biomass burning."
+   ],
+   "subIndicator": "Awareness of clean energy benefits",
+   "indicatorCode": "MP05",
+   "solutionsHigh": [
+    "Transition agricultural irrigation pumps to solar-powered systems.",
+    "Establish solar micro-grids for self-sufficient village electricity.",
+    "Transition community centers, schools, and health clinics to 100% solar power."
+   ],
+   "solutionsMedium": [
+    "Install solar home lighting systems and solar lanterns for low-income households.",
+    "Set up community biogas (gobar gas) plants linked to common dairy sheds.",
+    "Provide technical training to local youth for solar system installation and repair.",
+    "Advocate for solar energy subsidies in local administrative meetings."
+   ],
+   "subIndicatorCode": "MP0506"
+  },
+  {
+   "sNo": 34,
+   "indicator": "Agriculture",
+   "solutionsLow": [
+    "Promote natural and low-chemical farming techniques to reduce fertilizer reliance.",
+    "Conduct soil-testing camps to optimize nutrient application.",
+    "Enforce strict rules against farming on vulnerable riverbanks to prevent erosion.",
+    "Promote basic composting and organic manure production."
+   ],
+   "subIndicator": "Household dependence on agriculture as a primary source of livelihood",
+   "indicatorCode": "MP06",
+   "solutionsHigh": [
+    "Link local organic produce to premium markets and organic retail brands.",
+    "Deploy smart-agriculture technologies like soil-moisture sensors and automated irrigation.",
+    "Establish organic seed banks and organic research model farms."
+   ],
+   "solutionsMedium": [
+    "Introduce micro-irrigation systems (drip and sprinkler) to conserve water.",
+    "Train farmers in advanced organic farming, crop rotation, and bio-pest control.",
+    "Promote climate-resilient and low-water-use crop varieties.",
+    "Establish vermicompost production units at the household level."
+   ],
+   "subIndicatorCode": "MP0601"
+  },
+  {
+   "sNo": 35,
+   "indicator": "Agriculture",
+   "solutionsLow": [
+    "Promote natural and low-chemical farming techniques to reduce fertilizer reliance.",
+    "Conduct soil-testing camps to optimize nutrient application.",
+    "Enforce strict rules against farming on vulnerable riverbanks to prevent erosion.",
+    "Promote basic composting and organic manure production."
+   ],
+   "subIndicator": "Dependence on river water for agricultural irrigation",
+   "indicatorCode": "MP06",
+   "solutionsHigh": [
+    "Link local organic produce to premium markets and organic retail brands.",
+    "Deploy smart-agriculture technologies like soil-moisture sensors and automated irrigation.",
+    "Establish organic seed banks and organic research model farms."
+   ],
+   "solutionsMedium": [
+    "Introduce micro-irrigation systems (drip and sprinkler) to conserve water.",
+    "Train farmers in advanced organic farming, crop rotation, and bio-pest control.",
+    "Promote climate-resilient and low-water-use crop varieties.",
+    "Establish vermicompost production units at the household level."
+   ],
+   "subIndicatorCode": "MP0602"
+  },
+  {
+   "sNo": 36,
+   "indicator": "Agriculture",
+   "solutionsLow": [
+    "Promote natural and low-chemical farming techniques to reduce fertilizer reliance.",
+    "Conduct soil-testing camps to optimize nutrient application.",
+    "Enforce strict rules against farming on vulnerable riverbanks to prevent erosion.",
+    "Promote basic composting and organic manure production."
+   ],
+   "subIndicator": "Extent of riverbed/riverbank farming and cultivation within riverine habitats",
+   "indicatorCode": "MP06",
+   "solutionsHigh": [
+    "Link local organic produce to premium markets and organic retail brands.",
+    "Deploy smart-agriculture technologies like soil-moisture sensors and automated irrigation.",
+    "Establish organic seed banks and organic research model farms."
+   ],
+   "solutionsMedium": [
+    "Introduce micro-irrigation systems (drip and sprinkler) to conserve water.",
+    "Train farmers in advanced organic farming, crop rotation, and bio-pest control.",
+    "Promote climate-resilient and low-water-use crop varieties.",
+    "Establish vermicompost production units at the household level."
+   ],
+   "subIndicatorCode": "MP0603"
+  },
+  {
+   "sNo": 37,
+   "indicator": "Agriculture",
+   "solutionsLow": [
+    "Promote natural and low-chemical farming techniques to reduce fertilizer reliance.",
+    "Conduct soil-testing camps to optimize nutrient application.",
+    "Enforce strict rules against farming on vulnerable riverbanks to prevent erosion.",
+    "Promote basic composting and organic manure production."
+   ],
+   "subIndicator": "Use of chemical fertilizers in agricultural production",
+   "indicatorCode": "MP06",
+   "solutionsHigh": [
+    "Link local organic produce to premium markets and organic retail brands.",
+    "Deploy smart-agriculture technologies like soil-moisture sensors and automated irrigation.",
+    "Establish organic seed banks and organic research model farms."
+   ],
+   "solutionsMedium": [
+    "Introduce micro-irrigation systems (drip and sprinkler) to conserve water.",
+    "Train farmers in advanced organic farming, crop rotation, and bio-pest control.",
+    "Promote climate-resilient and low-water-use crop varieties.",
+    "Establish vermicompost production units at the household level."
+   ],
+   "subIndicatorCode": "MP0604"
+  },
+  {
+   "sNo": 38,
+   "indicator": "Agriculture",
+   "solutionsLow": [
+    "Promote natural and low-chemical farming techniques to reduce fertilizer reliance.",
+    "Conduct soil-testing camps to optimize nutrient application.",
+    "Enforce strict rules against farming on vulnerable riverbanks to prevent erosion.",
+    "Promote basic composting and organic manure production."
+   ],
+   "subIndicator": "Use of chemical pesticides and agrochemicals in agricultural production",
+   "indicatorCode": "MP06",
+   "solutionsHigh": [
+    "Link local organic produce to premium markets and organic retail brands.",
+    "Deploy smart-agriculture technologies like soil-moisture sensors and automated irrigation.",
+    "Establish organic seed banks and organic research model farms."
+   ],
+   "solutionsMedium": [
+    "Introduce micro-irrigation systems (drip and sprinkler) to conserve water.",
+    "Train farmers in advanced organic farming, crop rotation, and bio-pest control.",
+    "Promote climate-resilient and low-water-use crop varieties.",
+    "Establish vermicompost production units at the household level."
+   ],
+   "subIndicatorCode": "MP0605"
+  },
+  {
+   "sNo": 39,
+   "indicator": "Agriculture",
+   "solutionsLow": [
+    "Promote natural and low-chemical farming techniques to reduce fertilizer reliance.",
+    "Conduct soil-testing camps to optimize nutrient application.",
+    "Enforce strict rules against farming on vulnerable riverbanks to prevent erosion.",
+    "Promote basic composting and organic manure production."
+   ],
+   "subIndicator": "Adoption of organic, natural, or low-chemical farming practices",
+   "indicatorCode": "MP06",
+   "solutionsHigh": [
+    "Link local organic produce to premium markets and organic retail brands.",
+    "Deploy smart-agriculture technologies like soil-moisture sensors and automated irrigation.",
+    "Establish organic seed banks and organic research model farms."
+   ],
+   "solutionsMedium": [
+    "Introduce micro-irrigation systems (drip and sprinkler) to conserve water.",
+    "Train farmers in advanced organic farming, crop rotation, and bio-pest control.",
+    "Promote climate-resilient and low-water-use crop varieties.",
+    "Establish vermicompost production units at the household level."
+   ],
+   "subIndicatorCode": "MP0606"
+  },
+  {
+   "sNo": 40,
+   "indicator": "Agriculture",
+   "solutionsLow": [
+    "Promote natural and low-chemical farming techniques to reduce fertilizer reliance.",
+    "Conduct soil-testing camps to optimize nutrient application.",
+    "Enforce strict rules against farming on vulnerable riverbanks to prevent erosion.",
+    "Promote basic composting and organic manure production."
+   ],
+   "subIndicator": "Contribution of agriculture activities to household income diversification",
+   "indicatorCode": "MP06",
+   "solutionsHigh": [
+    "Link local organic produce to premium markets and organic retail brands.",
+    "Deploy smart-agriculture technologies like soil-moisture sensors and automated irrigation.",
+    "Establish organic seed banks and organic research model farms."
+   ],
+   "solutionsMedium": [
+    "Introduce micro-irrigation systems (drip and sprinkler) to conserve water.",
+    "Train farmers in advanced organic farming, crop rotation, and bio-pest control.",
+    "Promote climate-resilient and low-water-use crop varieties.",
+    "Establish vermicompost production units at the household level."
+   ],
+   "subIndicatorCode": "MP0607"
+  },
+  {
+   "sNo": 41,
+   "indicator": "Animal Husbandry",
+   "solutionsLow": [
+    "Construct animal shelters and waste pits away from riverine habitats and water sources.",
+    "Promote stall-feeding (zero grazing) to protect sensitive river banks from erosion.",
+    "Conduct regular animal vaccination and deworming camps.",
+    "Promote green fodder cultivation in household backyards."
+   ],
+   "subIndicator": "Household dependence on livestock-based livelihoods",
+   "indicatorCode": "MP07",
+   "solutionsHigh": [
+    "Link dairy waste to large-scale biogas generation and vermicomposting enterprises.",
+    "Establish temperature-controlled dairy storage and automatic milk testers.",
+    "Launch organic milk and dairy product brands with regional retail ties."
+   ],
+   "solutionsMedium": [
+    "Form dairy cooperatives to pool milk and ensure better pricing.",
+    "Train farmers in balanced feed formulation and organic livestock management.",
+    "Support standard cross-breeding and indigenous high-yielding breeds.",
+    "Set up silage-making units for year-round quality feed availability."
+   ],
+   "subIndicatorCode": "MP0701"
+  },
+  {
+   "sNo": 42,
+   "indicator": "Animal Husbandry",
+   "solutionsLow": [
+    "Construct animal shelters and waste pits away from riverine habitats and water sources.",
+    "Promote stall-feeding (zero grazing) to protect sensitive river banks from erosion.",
+    "Conduct regular animal vaccination and deworming camps.",
+    "Promote green fodder cultivation in household backyards."
+   ],
+   "subIndicator": "Dependence on river and wetland resources for livestock water requirements",
+   "indicatorCode": "MP07",
+   "solutionsHigh": [
+    "Link dairy waste to large-scale biogas generation and vermicomposting enterprises.",
+    "Establish temperature-controlled dairy storage and automatic milk testers.",
+    "Launch organic milk and dairy product brands with regional retail ties."
+   ],
+   "solutionsMedium": [
+    "Form dairy cooperatives to pool milk and ensure better pricing.",
+    "Train farmers in balanced feed formulation and organic livestock management.",
+    "Support standard cross-breeding and indigenous high-yielding breeds.",
+    "Set up silage-making units for year-round quality feed availability."
+   ],
+   "subIndicatorCode": "MP0702"
+  },
+  {
+   "sNo": 43,
+   "indicator": "Animal Husbandry",
+   "solutionsLow": [
+    "Construct animal shelters and waste pits away from riverine habitats and water sources.",
+    "Promote stall-feeding (zero grazing) to protect sensitive river banks from erosion.",
+    "Conduct regular animal vaccination and deworming camps.",
+    "Promote green fodder cultivation in household backyards."
+   ],
+   "subIndicator": "Pressure on riverine vegetation and habitats due to fodder collection",
+   "indicatorCode": "MP07",
+   "solutionsHigh": [
+    "Link dairy waste to large-scale biogas generation and vermicomposting enterprises.",
+    "Establish temperature-controlled dairy storage and automatic milk testers.",
+    "Launch organic milk and dairy product brands with regional retail ties."
+   ],
+   "solutionsMedium": [
+    "Form dairy cooperatives to pool milk and ensure better pricing.",
+    "Train farmers in balanced feed formulation and organic livestock management.",
+    "Support standard cross-breeding and indigenous high-yielding breeds.",
+    "Set up silage-making units for year-round quality feed availability."
+   ],
+   "subIndicatorCode": "MP0703"
+  },
+  {
+   "sNo": 44,
+   "indicator": "Animal Husbandry",
+   "solutionsLow": [
+    "Construct animal shelters and waste pits away from riverine habitats and water sources.",
+    "Promote stall-feeding (zero grazing) to protect sensitive river banks from erosion.",
+    "Conduct regular animal vaccination and deworming camps.",
+    "Promote green fodder cultivation in household backyards."
+   ],
+   "subIndicator": "Impact of livestock activities on riverine ecosystems",
+   "indicatorCode": "MP07",
+   "solutionsHigh": [
+    "Link dairy waste to large-scale biogas generation and vermicomposting enterprises.",
+    "Establish temperature-controlled dairy storage and automatic milk testers.",
+    "Launch organic milk and dairy product brands with regional retail ties."
+   ],
+   "solutionsMedium": [
+    "Form dairy cooperatives to pool milk and ensure better pricing.",
+    "Train farmers in balanced feed formulation and organic livestock management.",
+    "Support standard cross-breeding and indigenous high-yielding breeds.",
+    "Set up silage-making units for year-round quality feed availability."
+   ],
+   "subIndicatorCode": "MP0704"
+  },
+  {
+   "sNo": 45,
+   "indicator": "Animal Husbandry",
+   "solutionsLow": [
+    "Construct animal shelters and waste pits away from riverine habitats and water sources.",
+    "Promote stall-feeding (zero grazing) to protect sensitive river banks from erosion.",
+    "Conduct regular animal vaccination and deworming camps.",
+    "Promote green fodder cultivation in household backyards."
+   ],
+   "subIndicator": "Contribution of livestock-related activities to household income diversification",
+   "indicatorCode": "MP07",
+   "solutionsHigh": [
+    "Link dairy waste to large-scale biogas generation and vermicomposting enterprises.",
+    "Establish temperature-controlled dairy storage and automatic milk testers.",
+    "Launch organic milk and dairy product brands with regional retail ties."
+   ],
+   "solutionsMedium": [
+    "Form dairy cooperatives to pool milk and ensure better pricing.",
+    "Train farmers in balanced feed formulation and organic livestock management.",
+    "Support standard cross-breeding and indigenous high-yielding breeds.",
+    "Set up silage-making units for year-round quality feed availability."
+   ],
+   "subIndicatorCode": "MP0705"
+  },
+  {
+   "sNo": 46,
+   "indicator": "Fishery",
+   "solutionsLow": [
+    "Enforce strict bans on unsustainable gears like mosquito nets (Mariya) and dynamite/poison.",
+    "Enforce closed seasons during the fish breeding period to restore stock.",
+    "Form community-patrolling groups to monitor local fish landing sites.",
+    "Conduct workshops on sustainable catch sizes."
+   ],
+   "subIndicator": "Household dependence on fishing for livelihood",
+   "indicatorCode": "MP08",
+   "solutionsHigh": [
+    "Develop high-value ornamental fish breeding and trade units for self-employment.",
+    "Establish solar-powered cold storage units at landing sites to prevent spoilage.",
+    "Establish direct logistics supply chains to urban fish markets."
+   ],
+   "solutionsMedium": [
+    "Provide training and credit support for private pond-based pisciculture.",
+    "Promote community-owned pen culture and cage culture in suitable water bodies.",
+    "Establish community hatcheries to supply quality, native fingerlings.",
+    "Form fish-marketing cooperatives to reduce middleman exploitation."
+   ],
+   "subIndicatorCode": "MP0801"
+  },
+  {
+   "sNo": 47,
+   "indicator": "Fishery",
+   "solutionsLow": [
+    "Enforce strict bans on unsustainable gears like mosquito nets (Mariya) and dynamite/poison.",
+    "Enforce closed seasons during the fish breeding period to restore stock.",
+    "Form community-patrolling groups to monitor local fish landing sites.",
+    "Conduct workshops on sustainable catch sizes."
+   ],
+   "subIndicator": "Use of unsustainable fishing practices",
+   "indicatorCode": "MP08",
+   "solutionsHigh": [
+    "Develop high-value ornamental fish breeding and trade units for self-employment.",
+    "Establish solar-powered cold storage units at landing sites to prevent spoilage.",
+    "Establish direct logistics supply chains to urban fish markets."
+   ],
+   "solutionsMedium": [
+    "Provide training and credit support for private pond-based pisciculture.",
+    "Promote community-owned pen culture and cage culture in suitable water bodies.",
+    "Establish community hatcheries to supply quality, native fingerlings.",
+    "Form fish-marketing cooperatives to reduce middleman exploitation."
+   ],
+   "subIndicatorCode": "MP0802"
+  },
+  {
+   "sNo": 48,
+   "indicator": "Fishery",
+   "solutionsLow": [
+    "Enforce strict bans on unsustainable gears like mosquito nets (Mariya) and dynamite/poison.",
+    "Enforce closed seasons during the fish breeding period to restore stock.",
+    "Form community-patrolling groups to monitor local fish landing sites.",
+    "Conduct workshops on sustainable catch sizes."
+   ],
+   "subIndicator": "Awareness of sustainable fishing practices",
+   "indicatorCode": "MP08",
+   "solutionsHigh": [
+    "Develop high-value ornamental fish breeding and trade units for self-employment.",
+    "Establish solar-powered cold storage units at landing sites to prevent spoilage.",
+    "Establish direct logistics supply chains to urban fish markets."
+   ],
+   "solutionsMedium": [
+    "Provide training and credit support for private pond-based pisciculture.",
+    "Promote community-owned pen culture and cage culture in suitable water bodies.",
+    "Establish community hatcheries to supply quality, native fingerlings.",
+    "Form fish-marketing cooperatives to reduce middleman exploitation."
+   ],
+   "subIndicatorCode": "MP0803"
+  },
+  {
+   "sNo": 49,
+   "indicator": "Fishery",
+   "solutionsLow": [
+    "Enforce strict bans on unsustainable gears like mosquito nets (Mariya) and dynamite/poison.",
+    "Enforce closed seasons during the fish breeding period to restore stock.",
+    "Form community-patrolling groups to monitor local fish landing sites.",
+    "Conduct workshops on sustainable catch sizes."
+   ],
+   "subIndicator": "Awareness and practice of fishing regulations and closed seasons",
+   "indicatorCode": "MP08",
+   "solutionsHigh": [
+    "Develop high-value ornamental fish breeding and trade units for self-employment.",
+    "Establish solar-powered cold storage units at landing sites to prevent spoilage.",
+    "Establish direct logistics supply chains to urban fish markets."
+   ],
+   "solutionsMedium": [
+    "Provide training and credit support for private pond-based pisciculture.",
+    "Promote community-owned pen culture and cage culture in suitable water bodies.",
+    "Establish community hatcheries to supply quality, native fingerlings.",
+    "Form fish-marketing cooperatives to reduce middleman exploitation."
+   ],
+   "subIndicatorCode": "MP0804"
+  },
+  {
+   "sNo": 50,
+   "indicator": "Biodiversity Conservation Plan",
+   "solutionsLow": [
+    "Demarcate critical nesting, breeding, and spawning grounds of key species.",
+    "Restore local riparian vegetation by planting native trees (bamboo, willow).",
+    "Organize community guards to prevent illegal wildlife poaching and sand mining.",
+    "Install warning and educational signage at key biodiversity hotspots."
+   ],
+   "subIndicator": "Presence and occurrence of priority aquatic and terrestrial biodiversity species",
+   "indicatorCode": "MP09",
+   "solutionsHigh": [
+    "Establish community-managed biodiversity conservation reserves.",
+    "Deploy automated camera traps and drone monitoring for habitat vigilance.",
+    "Liaise with national scientific agencies for wildlife tracking and data research."
+   ],
+   "solutionsMedium": [
+    "Incorporate conservation rules directly into village Panchayat bylaws.",
+    "Control and remove invasive weed species (water hyacinth, lantana) from wetlands.",
+    "Draft and maintain the People's Biodiversity Register (PBR) regularly.",
+    "Establish low-impact nature trails and eco-tourism guidelines."
+   ],
+   "subIndicatorCode": "MP0901"
+  },
+  {
+   "sNo": 51,
+   "indicator": "Biodiversity Conservation Plan",
+   "solutionsLow": [
+    "Demarcate critical nesting, breeding, and spawning grounds of key species.",
+    "Restore local riparian vegetation by planting native trees (bamboo, willow).",
+    "Organize community guards to prevent illegal wildlife poaching and sand mining.",
+    "Install warning and educational signage at key biodiversity hotspots."
+   ],
+   "subIndicator": "Dependence on river for livelihood",
+   "indicatorCode": "MP09",
+   "solutionsHigh": [
+    "Establish community-managed biodiversity conservation reserves.",
+    "Deploy automated camera traps and drone monitoring for habitat vigilance.",
+    "Liaise with national scientific agencies for wildlife tracking and data research."
+   ],
+   "solutionsMedium": [
+    "Incorporate conservation rules directly into village Panchayat bylaws.",
+    "Control and remove invasive weed species (water hyacinth, lantana) from wetlands.",
+    "Draft and maintain the People's Biodiversity Register (PBR) regularly.",
+    "Establish low-impact nature trails and eco-tourism guidelines."
+   ],
+   "subIndicatorCode": "MP0902"
+  },
+  {
+   "sNo": 52,
+   "indicator": "Biodiversity Conservation Plan",
+   "solutionsLow": [
+    "Demarcate critical nesting, breeding, and spawning grounds of key species.",
+    "Restore local riparian vegetation by planting native trees (bamboo, willow).",
+    "Organize community guards to prevent illegal wildlife poaching and sand mining.",
+    "Install warning and educational signage at key biodiversity hotspots."
+   ],
+   "subIndicator": "Dependence on river for drinking water and irrigation (Level of extraction)",
+   "indicatorCode": "MP09",
+   "solutionsHigh": [
+    "Establish community-managed biodiversity conservation reserves.",
+    "Deploy automated camera traps and drone monitoring for habitat vigilance.",
+    "Liaise with national scientific agencies for wildlife tracking and data research."
+   ],
+   "solutionsMedium": [
+    "Incorporate conservation rules directly into village Panchayat bylaws.",
+    "Control and remove invasive weed species (water hyacinth, lantana) from wetlands.",
+    "Draft and maintain the People's Biodiversity Register (PBR) regularly.",
+    "Establish low-impact nature trails and eco-tourism guidelines."
+   ],
+   "subIndicatorCode": "MP0903"
+  },
+  {
+   "sNo": 53,
+   "indicator": "Biodiversity Conservation Plan",
+   "solutionsLow": [
+    "Demarcate critical nesting, breeding, and spawning grounds of key species.",
+    "Restore local riparian vegetation by planting native trees (bamboo, willow).",
+    "Organize community guards to prevent illegal wildlife poaching and sand mining.",
+    "Install warning and educational signage at key biodiversity hotspots."
+   ],
+   "subIndicator": "Dependence on riverine natural resources and associated pressure on biodiversity",
+   "indicatorCode": "MP09",
+   "solutionsHigh": [
+    "Establish community-managed biodiversity conservation reserves.",
+    "Deploy automated camera traps and drone monitoring for habitat vigilance.",
+    "Liaise with national scientific agencies for wildlife tracking and data research."
+   ],
+   "solutionsMedium": [
+    "Incorporate conservation rules directly into village Panchayat bylaws.",
+    "Control and remove invasive weed species (water hyacinth, lantana) from wetlands.",
+    "Draft and maintain the People's Biodiversity Register (PBR) regularly.",
+    "Establish low-impact nature trails and eco-tourism guidelines."
+   ],
+   "subIndicatorCode": "MP0904"
+  },
+  {
+   "sNo": 54,
+   "indicator": "Biodiversity Conservation Plan",
+   "solutionsLow": [
+    "Demarcate critical nesting, breeding, and spawning grounds of key species.",
+    "Restore local riparian vegetation by planting native trees (bamboo, willow).",
+    "Organize community guards to prevent illegal wildlife poaching and sand mining.",
+    "Install warning and educational signage at key biodiversity hotspots."
+   ],
+   "subIndicator": "Dependence on river for Sand and other construction material",
+   "indicatorCode": "MP09",
+   "solutionsHigh": [
+    "Establish community-managed biodiversity conservation reserves.",
+    "Deploy automated camera traps and drone monitoring for habitat vigilance.",
+    "Liaise with national scientific agencies for wildlife tracking and data research."
+   ],
+   "solutionsMedium": [
+    "Incorporate conservation rules directly into village Panchayat bylaws.",
+    "Control and remove invasive weed species (water hyacinth, lantana) from wetlands.",
+    "Draft and maintain the People's Biodiversity Register (PBR) regularly.",
+    "Establish low-impact nature trails and eco-tourism guidelines."
+   ],
+   "subIndicatorCode": "MP0905"
+  },
+  {
+   "sNo": 55,
+   "indicator": "Biodiversity Conservation Plan",
+   "solutionsLow": [
+    "Demarcate critical nesting, breeding, and spawning grounds of key species.",
+    "Restore local riparian vegetation by planting native trees (bamboo, willow).",
+    "Organize community guards to prevent illegal wildlife poaching and sand mining.",
+    "Install warning and educational signage at key biodiversity hotspots."
+   ],
+   "subIndicator": "Incidence of illegal hunting, poaching, wildlife capture, or exploitation",
+   "indicatorCode": "MP09",
+   "solutionsHigh": [
+    "Establish community-managed biodiversity conservation reserves.",
+    "Deploy automated camera traps and drone monitoring for habitat vigilance.",
+    "Liaise with national scientific agencies for wildlife tracking and data research."
+   ],
+   "solutionsMedium": [
+    "Incorporate conservation rules directly into village Panchayat bylaws.",
+    "Control and remove invasive weed species (water hyacinth, lantana) from wetlands.",
+    "Draft and maintain the People's Biodiversity Register (PBR) regularly.",
+    "Establish low-impact nature trails and eco-tourism guidelines."
+   ],
+   "subIndicatorCode": "MP0906"
+  },
+  {
+   "sNo": 56,
+   "indicator": "Biodiversity Conservation Plan",
+   "solutionsLow": [
+    "Demarcate critical nesting, breeding, and spawning grounds of key species.",
+    "Restore local riparian vegetation by planting native trees (bamboo, willow).",
+    "Organize community guards to prevent illegal wildlife poaching and sand mining.",
+    "Install warning and educational signage at key biodiversity hotspots."
+   ],
+   "subIndicator": "Habitat degradation due to human activities",
+   "indicatorCode": "MP09",
+   "solutionsHigh": [
+    "Establish community-managed biodiversity conservation reserves.",
+    "Deploy automated camera traps and drone monitoring for habitat vigilance.",
+    "Liaise with national scientific agencies for wildlife tracking and data research."
+   ],
+   "solutionsMedium": [
+    "Incorporate conservation rules directly into village Panchayat bylaws.",
+    "Control and remove invasive weed species (water hyacinth, lantana) from wetlands.",
+    "Draft and maintain the People's Biodiversity Register (PBR) regularly.",
+    "Establish low-impact nature trails and eco-tourism guidelines."
+   ],
+   "subIndicatorCode": "MP0907"
+  },
+  {
+   "sNo": 57,
+   "indicator": "Biodiversity Conservation Plan",
+   "solutionsLow": [
+    "Demarcate critical nesting, breeding, and spawning grounds of key species.",
+    "Restore local riparian vegetation by planting native trees (bamboo, willow).",
+    "Organize community guards to prevent illegal wildlife poaching and sand mining.",
+    "Install warning and educational signage at key biodiversity hotspots."
+   ],
+   "subIndicator": "Occurrence of unsustainable fishing practices affecting aquatic biodiversity",
+   "indicatorCode": "MP09",
+   "solutionsHigh": [
+    "Establish community-managed biodiversity conservation reserves.",
+    "Deploy automated camera traps and drone monitoring for habitat vigilance.",
+    "Liaise with national scientific agencies for wildlife tracking and data research."
+   ],
+   "solutionsMedium": [
+    "Incorporate conservation rules directly into village Panchayat bylaws.",
+    "Control and remove invasive weed species (water hyacinth, lantana) from wetlands.",
+    "Draft and maintain the People's Biodiversity Register (PBR) regularly.",
+    "Establish low-impact nature trails and eco-tourism guidelines."
+   ],
+   "subIndicatorCode": "MP0908"
+  },
+  {
+   "sNo": 58,
+   "indicator": "Biodiversity Conservation Plan",
+   "solutionsLow": [
+    "Demarcate critical nesting, breeding, and spawning grounds of key species.",
+    "Restore local riparian vegetation by planting native trees (bamboo, willow).",
+    "Organize community guards to prevent illegal wildlife poaching and sand mining.",
+    "Install warning and educational signage at key biodiversity hotspots."
+   ],
+   "subIndicator": "Protection status of critical habitats, breeding areas, nesting sites, and riverine vegetation",
+   "indicatorCode": "MP09",
+   "solutionsHigh": [
+    "Establish community-managed biodiversity conservation reserves.",
+    "Deploy automated camera traps and drone monitoring for habitat vigilance.",
+    "Liaise with national scientific agencies for wildlife tracking and data research."
+   ],
+   "solutionsMedium": [
+    "Incorporate conservation rules directly into village Panchayat bylaws.",
+    "Control and remove invasive weed species (water hyacinth, lantana) from wetlands.",
+    "Draft and maintain the People's Biodiversity Register (PBR) regularly.",
+    "Establish low-impact nature trails and eco-tourism guidelines."
+   ],
+   "subIndicatorCode": "MP0909"
+  },
+  {
+   "sNo": 59,
+   "indicator": "Biodiversity Conservation Plan",
+   "solutionsLow": [
+    "Demarcate critical nesting, breeding, and spawning grounds of key species.",
+    "Restore local riparian vegetation by planting native trees (bamboo, willow).",
+    "Organize community guards to prevent illegal wildlife poaching and sand mining.",
+    "Install warning and educational signage at key biodiversity hotspots."
+   ],
+   "subIndicator": "Presence and functionality of biodiversity governance mechanisms (Activities by BMC, Forest department, Ganga Prahari, etc.)",
+   "indicatorCode": "MP09",
+   "solutionsHigh": [
+    "Establish community-managed biodiversity conservation reserves.",
+    "Deploy automated camera traps and drone monitoring for habitat vigilance.",
+    "Liaise with national scientific agencies for wildlife tracking and data research."
+   ],
+   "solutionsMedium": [
+    "Incorporate conservation rules directly into village Panchayat bylaws.",
+    "Control and remove invasive weed species (water hyacinth, lantana) from wetlands.",
+    "Draft and maintain the People's Biodiversity Register (PBR) regularly.",
+    "Establish low-impact nature trails and eco-tourism guidelines."
+   ],
+   "subIndicatorCode": "MP0910"
+  }
+ ],
+ "aboutTitle": "About the Microplan",
+ "focusAreas": [
+  {
+   "icon": "Leaf",
+   "color": "bg-green-100 text-green-600",
+   "label": "Community Awareness"
+  },
+  {
+   "icon": "Users",
+   "color": "bg-indigo-100 text-indigo-600",
+   "label": "Community Based Institution"
+  },
+  {
+   "icon": "Droplets",
+   "color": "bg-blue-100 text-blue-600",
+   "label": "Hygiene and Sanitation"
+  },
+  {
+   "icon": "GraduationCap",
+   "color": "bg-purple-100 text-purple-600",
+   "label": "Livelihood and Skill Development"
+  },
+  {
+   "icon": "Target",
+   "color": "bg-amber-100 text-amber-600",
+   "label": "Renewable Energy"
+  },
+  {
+   "icon": "Wheat",
+   "color": "bg-yellow-100 text-yellow-600",
+   "label": "Agriculture"
+  },
+  {
+   "icon": "Dog",
+   "color": "bg-orange-100 text-orange-600",
+   "label": "Animal Husbandry"
+  },
+  {
+   "icon": "Fish",
+   "color": "bg-cyan-100 text-cyan-600",
+   "label": "Fishery"
+  },
+  {
+   "icon": "TreePine",
+   "color": "bg-emerald-100 text-emerald-600",
+   "label": "Biodiversity Conservation Plan"
+  }
+ ],
+ "focusBlurb": "9 assessment categories with expandable sub-indicators and tailored solutions mapped to Low / Medium / High score levels.",
+ "focusTitle": "Key Focus Areas",
+ "heroEyebrow": "Namami Gange Programme",
+ "galleryTitle": "From the Ganga River Basin",
+ "partnerLogos": [
+  {
+   "alt": "Ministry of Jal Shakti logo",
+   "src": "/Ministry_of_Jal_Shakti.png"
+  },
+  {
+   "alt": "WII logo",
+   "src": "/WII-LogoMaroon%20(1).png"
+  },
+  {
+   "alt": "NMCG logo",
+   "src": "/nmcgGif.gif"
+  },
+  {
+   "alt": "Arth Ganga logo",
+   "src": "/Arth%20Ganga%20eng%20logo.png"
+  }
+ ],
+ "photoGallery": [
+  {
+   "src": "https://images.unsplash.com/photo-1701619879211-e03adf1993a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxWYXJhbmFzaSUyMGdoYXQlMjByaXZlciUyMEdhbmdlc3xlbnwxfHx8fDE3NzI0NDYzNjB8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+   "caption": "Varanasi Ghats - Sacred River Steps"
+  },
+  {
+   "src": "https://images.unsplash.com/photo-1720819029162-8500607ae232?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxSaXNoaWtlc2glMjByaXZlciUyMGJyaWRnZSUyMEluZGlhfGVufDF8fHx8MTc3MjQ0NjM2MHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+   "caption": "Rishikesh - Gateway to the Himalayas"
+  },
+  {
+   "src": "https://images.unsplash.com/photo-1722067487813-3650fb50f028?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxVdHRhcmFraGFuZCUyMG1vdW50YWluJTIwcml2ZXIlMjBIaW1hbGF5YXxlbnwxfHx8fDE3NzI0NDYzNjN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+   "caption": "Uttarakhand - Himalayan River Origins"
+  },
+  {
+   "src": "https://images.unsplash.com/photo-1552559590-952a24ab39ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxJbmRpYSUyMHJpdmVyJTIwc3VucmlzZSUyMGJvYXR8ZW58MXx8fHwxNzcyNDQ2MzY3fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+   "caption": "Sunrise on the Ganga - Daily Life"
+  }
+ ],
+ "mapDescription": "Click any village point to navigate to its detailed assessment",
+ "heroDescription": "Comprehensive assessment of villages along the Ganga River basin, covering key development categories across multiple states.",
+ "topVillagesTitle": "Top-Scored Villages"
+}

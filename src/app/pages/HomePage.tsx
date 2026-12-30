@@ -191,7 +191,7 @@ export function HomePage({ initialVillages, siteContent }: HomePageProps) {
           <p className="text-[14px] text-gray-600 leading-relaxed">
             Spanning across {statesSet.size} states - {Array.from(statesSet).join(", ")} - this portal
             provides an interactive GIS-based view to explore village-level data, view assessment scores,
-            and access recommended solutions based on each village's unique profile.
+            and access suggested activities based on each village's unique profile.
           </p>
         </div>
         <div>
@@ -212,8 +212,8 @@ export function HomePage({ initialVillages, siteContent }: HomePageProps) {
           </div>
           <div className="mt-4 p-4 rounded-xl bg-gradient-to-r from-blue-50 to-indigo-50 border border-blue-100">
             <p className="text-[13px] text-blue-700">
-              <strong>9 Assessment Categories</strong> with expandable sub-indicators and tailored
-              solutions mapped to Low / Medium / High score levels.
+              <strong>9 Assessment Categories</strong> with expandable sub-indicators and
+              suggested activities mapped to Low / Medium / High score levels.
             </p>
           </div>
         </div>
