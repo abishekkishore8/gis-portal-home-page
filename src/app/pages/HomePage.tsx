@@ -5,7 +5,6 @@ import { useRouter } from "next/navigation";
 import {
   ArrowRight,
   BarChart3,
-  Globe,
   Home,
   List,
   Map,
@@ -50,7 +49,7 @@ export function HomePage({ initialVillages, siteContent }: HomePageProps) {
           <div className="w-full md:w-auto flex items-center justify-between">
             <div className="flex items-center gap-3">
               <div className="w-9 h-9 rounded-lg bg-white flex items-center justify-center border border-gray-200 shadow-sm">
-                <Globe className="w-5 h-5 text-blue-700" />
+                <img src="/logo.svg" alt="" className="w-7 h-7" />
               </div>
               <div>
                 <h1 className="text-[16px] md:text-[18px] text-gray-800 leading-tight">Digital Village Microplan Portal</h1>

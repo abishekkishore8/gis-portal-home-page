@@ -9,7 +9,7 @@ import { ImageGallery } from "../components/ImageGallery";
 import { BiodiversityCardViewer } from "../components/BiodiversityCardViewer";
 import type { SiteContent } from "../data/site-content";
 import type { Village } from "../data/village-types";
-import { Globe, Map, List, X, Menu } from "lucide-react";
+import { Map, List, X, Menu } from "lucide-react";
 
 type VillagesPageProps = {
   initialVillages: Village[];
@@ -78,8 +78,8 @@ export function VillagesPage({ initialVillages, siteContent }: VillagesPageProps
       <header className="bg-gradient-to-r from-blue-800 to-blue-700 text-white shadow-lg z-10">
         <div className="max-w-screen-2xl mx-auto flex items-center justify-between px-4 md:px-6 py-3">
           <div className="flex items-center gap-2 md:gap-3">
-            <div className="hidden sm:flex w-9 h-9 bg-white/20 rounded-lg items-center justify-center shrink-0">
-              <Globe className="w-4 h-4 md:w-5 md:h-5" />
+            <div className="hidden sm:flex w-9 h-9 bg-white rounded-lg items-center justify-center shrink-0">
+              <img src="/logo.svg" alt="" className="w-7 h-7" />
             </div>
             <div>
               <h1 className="text-[14px] sm:text-[16px] md:text-[18px] text-white leading-tight">Digital Village Microplan Portal</h1>
